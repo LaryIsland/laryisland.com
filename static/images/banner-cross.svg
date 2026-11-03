@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="1731 189 459 459" width="459" height="459">
+	<defs>
+		<path id="p1" d="M2158.72 277.4L2017.3 418.82L2158.32 559.85L2101.75 616.41L1960.73 475.39L1819.31 616.81L1762.74 560.25L1904.16 418.82L1762.34 277L1818.91 220.43L1960.73 362.26L2102.15 220.84Z"/>
+		<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="1960.53" y1="616.81" x2="1960.53" y2="220.43"><stop offset="0" stop-color="#1d7046"/><stop offset="1" stop-color="#1d7046"/></linearGradient>
+		<radialGradient id="g2" gradientUnits="userSpaceOnUse" cx="1960.53" cy="418.62" r="198.19"><stop offset="0" stop-color="#daa520"/><stop offset="1" stop-color="#d5c347"/></radialGradient>
+		<mask id="o1" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p1" fill="#000"/></mask>
+		<g id="c1"><use xlink:href="#p1" fill="none" stroke="url(#g2)" stroke-width="32" stroke-miterlimit="100" mask="url(#o1)"/></g>
+		<radialGradient id="g3" gradientUnits="userSpaceOnUse" cx="1960.5" cy="418.5" r="178"><stop offset="0" stop-color="#7d6638"/><stop offset="1" stop-color="#c2ad75"/></radialGradient>
+		<mask id="a1" style="mask-type:alpha" mask-type="alpha"><use xlink:href="#c1"/></mask>
+		<linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="1780.28" y1="418.5" x2="2140.72" y2="418.5"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.9" stop-color="#ffffff" stop-opacity="0.5"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+		<filter id="f1" filterUnits="userSpaceOnUse" x="1678" y="136" width="565" height="565" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="1" result="in0"/><feComposite in="SourceAlpha" in2="in0" operator="out" result="ring0"/><feFlood flood-color="#736c64" flood-opacity="0.51"/><feComposite in2="ring0" operator="in" result="frame0"/><feBlend in="frame0" in2="SourceGraphic" mode="normal" result="after0"/><feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="height1"/><feDiffuseLighting in="height1" surfaceScale="4.56" diffuseConstant="1" lighting-color="#fff"><feDistantLight azimuth="-90" elevation="16"/></feDiffuseLighting><feComponentTransfer result="light1"><feFuncR type="table" tableValues="0 0.5 0.53 0.55 0.57 0.59 0.61 0.64 0.66 0.68 0.7 0.75 0.8 0.85 0.89 0.94 0.99 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1"/></feComponentTransfer><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3.08 0 0 0 -2.08" result="lit1"/><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.48 0 0 0 1" result="shaded1"/><feGaussianBlur in="lit1" stdDeviation="2" result="lit1"/><feComposite in="lit1" in2="SourceAlpha" operator="in" result="litIn1"/><feFlood flood-color="#c2ad75" flood-opacity="0.1"/><feComposite in2="litIn1" operator="in" result="litPaint1"/><feBlend in="litPaint1" in2="after0" mode="screen" result="litAfter1"/><feGaussianBlur in="shaded1" stdDeviation="2" result="shaded1"/><feComposite in="shaded1" in2="SourceAlpha" operator="in" result="shadedIn1"/><feFlood flood-color="#b0904f" flood-opacity="0.09"/><feComposite in2="shadedIn1" operator="in" result="shadedPaint1"/><feBlend in="shadedPaint1" in2="litAfter1" mode="normal" result="shadedAfter1"/></filter>
+	</defs>
+	<g data-name="Cross">
+		<g data-name="Green Cross">
+			<use xlink:href="#p1" fill="none" stroke="#000000" stroke-width="42" stroke-miterlimit="100"/>
+			<use xlink:href="#p1" fill="url(#g1)"/>
+		</g>
+		<g data-name="Green Cross Gold">
+			<g filter="url(#f1)">
+				<g style="isolation:isolate">
+					<use xlink:href="#c1"/>
+					<rect x="1738" y="196" width="445" height="445" fill="url(#g3)" mask="url(#a1)" opacity="0.57"/>
+					<rect x="1738" y="196" width="445" height="445" fill="url(#g4)" mask="url(#a1)" style="mix-blend-mode:luminosity"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 -1 3261 835" width="3261" height="835">
+	<defs>
+		<path id="p1" d="M1799.96 395.39C1799.75 395.88 1799.26 396.23 1798.56 396.44C1795.41 404.21 1789.53 413.38 1783.79 419.05C1781.97 417.58 1778.26 415.41 1775.95 414.29C1780.36 410.65 1784.49 404.84 1786.31 400.5L1741.02 400.5L1741.02 392.17L1791.42 392.17L1792.4 391.54ZM1773.22 408.97C1773.15 409.67 1772.45 410.23 1771.33 410.44C1769.58 425.77 1763.77 441.59 1749.7 450.06C1747.81 448.52 1744.45 445.79 1742.07 444.46C1755.37 437.32 1760.83 423.46 1761.81 407.78Z"/>
+		<g id="c1"><use xlink:href="#p1" fill="#daa520"/></g>
+		<filter id="f1" filterUnits="userSpaceOnUse" x="1462" y="328" width="399" height="184" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha" result="outside0"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feOffset in="outside0" dx="-3.54" dy="-3.54"/><feGaussianBlur stdDeviation="2.5"/><feComposite in2="SourceAlpha" operator="in" result="shadowShape0"/><feFlood flood-color="#705510" flood-opacity="0.21"/><feComposite in2="shadowShape0" operator="in" result="shadow0"/><feBlend in="shadow0" in2="SourceGraphic" mode="multiply" result="after0"/><feGaussianBlur in="SourceAlpha" stdDeviation="6.4" result="height1"/><feDiffuseLighting in="height1" surfaceScale="52.9" diffuseConstant="1" lighting-color="#fff"><feDistantLight azimuth="-90" elevation="16"/></feDiffuseLighting><feComponentTransfer result="light1"><feFuncR type="table" tableValues="0 0.08 0.15 0.23 0.3 0.35 0.4 0.45 0.5 0.56 0.61 0.66 0.68 0.7 0.72 0.74 0.76 0.78 0.8 0.83 0.85 0.87 0.89 0.91 0.93 0.95 0.95 0.96 0.97 0.98 0.98 0.99 1"/></feComponentTransfer><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 0 0 0 -1.2" result="lit1"/><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.83 0 0 0 1" result="shaded1"/><feComposite in="lit1" in2="SourceAlpha" operator="in" result="litIn1"/><feFlood flood-color="#dac59c" flood-opacity="0.67"/><feComposite in2="litIn1" operator="in" result="litPaint1"/><feBlend in="litPaint1" in2="after0" mode="screen" result="litAfter1"/><feComposite in="shaded1" in2="SourceAlpha" operator="in" result="shadedIn1"/><feFlood flood-color="#80776a" flood-opacity="0.09"/><feComposite in2="shadedIn1" operator="in" result="shadedPaint1"/><feBlend in="shadedPaint1" in2="litAfter1" mode="normal" result="shadedAfter1"/></filter>
+	</defs>
+	<g data-name="Cross">
+		<g data-name="Irando">
+			<g filter="url(#f1)">
+				<g>
+					<use xlink:href="#c1"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,50 @@
+# Home page sections, in the order they appear.
+# `icon` is an SVG in templates/icons/, drawn large and faint behind the section's first card, and behind each mod page's title.
+# `mods` lists files in data/mods/ (without .toml), in the order their cards appear.
+#
+# The rest are this game's page rules. build.py stops if a mod breaks one:
+#   required_details  extra Details rows every mod must have; a list inside it means any one of those names will do
+#   detail_values     the only values allowed in those rows
+#   tags              the only tags allowed on cards and pages ("In development" is added by build.py, never by hand)
+#   required          keys every released mod must have, like "screenshot" or "commands";
+#                     a list inside it means any one of them will do
+# The looser rules every mod should follow are in build.py (mod_warnings), and only warn.
+#
+# `changelog_from` is where scripts/fetch_stats.py gets each released mod's changelog, and so its version:
+#   "modrinth"         Modrinth's version notes, from the mod's downloads.modrinth
+#   "readme"           the "### Name vX" headings in README.md, in the folder the mod's `source` points to
+#   "github releases"  the releases of the repo the mod's `source` points to (the packager makes one per git tag)
+# If that fails, the build uses the mod's own [[changelog]] and version instead.
+
+[[game]]
+id = "minecraft"
+name = "Minecraft"
+icon = "minecraft.svg"
+note = "Fabric mods"
+mods = ["screenfx"]
+required_details = ["Minecraft", "Loaders", "Environment"]
+detail_values = { Environment = ["Client-side", "Server-side", "Client and server"] }
+tags = ["Fabric", "Quilt", "NeoForge", "Forge", "Client-side", "Server-side"]
+required = ["icon", ["screenshot", "comparisons"]]
+changelog_from = "modrinth"
+
+[[game]]
+id = "borderlands"
+name = "Borderlands"
+icon = "borderlands.svg"
+note = "Python SDK mods for Borderlands 2 and The Pre-Sequel"
+mods = ["spareparts", "shieldrechargetimer", "meleeenhancement"]
+required_details = [["Game", "Games"], "Co-op"]
+detail_values = { Game = ["BL2", "TPS"], Games = ["BL2, TPS"], Co-op = ["Supported", "Client-side", "Not supported"] }
+tags = ["BL2", "TPS"]
+changelog_from = "readme"
+
+[[game]]
+id = "wow"
+name = "World of Warcraft: Forever"
+icon = "wow.svg"
+note = "Addons for World of Warcraft: Forever"
+mods = ["swingtimer", "pitifulloot", "combattextextended"]
+tags = ["Combat", "UI", "Raid"]
+required = ["commands"]
+changelog_from = "github releases"

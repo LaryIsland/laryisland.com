@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 -1 3261 835" width="3261" height="835">
+	<defs>
+		<path id="p1" d="M2294.44 393.15C2301.44 395.32 2309.84 399.03 2314.95 402.39L2310.33 410.37C2305.29 407.01 2297.03 403.16 2290.31 400.78ZM2292.06 440.54C2315.65 433.26 2331.89 419.54 2340.01 400.29C2342.6 402.39 2345.61 404.07 2348.2 405.47C2339.52 424.58 2322.79 439.49 2299.62 447.68C2299.48 448.45 2299.06 449.22 2298.43 449.5Z"/>
+		<g id="c1"><use xlink:href="#p1" fill="#daa520"/></g>
+		<filter id="f1" filterUnits="userSpaceOnUse" x="2080" y="325" width="402" height="187" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha" result="outside0"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer><feOffset in="outside0" dx="-3.54" dy="-3.54"/><feGaussianBlur stdDeviation="2.5"/><feComposite in2="SourceAlpha" operator="in" result="shadowShape0"/><feFlood flood-color="#705510" flood-opacity="0.21"/><feComposite in2="shadowShape0" operator="in" result="shadow0"/><feBlend in="shadow0" in2="SourceGraphic" mode="multiply" result="after0"/><feGaussianBlur in="SourceAlpha" stdDeviation="6.4" result="height1"/><feDiffuseLighting in="height1" surfaceScale="52.9" diffuseConstant="1" lighting-color="#fff"><feDistantLight azimuth="-90" elevation="16"/></feDiffuseLighting><feComponentTransfer result="light1"><feFuncR type="table" tableValues="0 0.08 0.15 0.23 0.3 0.35 0.4 0.45 0.5 0.56 0.61 0.66 0.68 0.7 0.72 0.74 0.76 0.78 0.8 0.83 0.85 0.87 0.89 0.91 0.93 0.95 0.95 0.96 0.97 0.98 0.98 0.99 1"/></feComponentTransfer><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 0 0 0 -1.2" result="lit1"/><feColorMatrix in="light1" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.83 0 0 0 1" result="shaded1"/><feComposite in="lit1" in2="SourceAlpha" operator="in" result="litIn1"/><feFlood flood-color="#dac59c" flood-opacity="0.67"/><feComposite in2="litIn1" operator="in" result="litPaint1"/><feBlend in="litPaint1" in2="after0" mode="screen" result="litAfter1"/><feComposite in="shaded1" in2="SourceAlpha" operator="in" result="shadedIn1"/><feFlood flood-color="#80776a" flood-opacity="0.09"/><feComposite in2="shadedIn1" operator="in" result="shadedPaint1"/><feBlend in="shadedPaint1" in2="litAfter1" mode="normal" result="shadedAfter1"/></filter>
+	</defs>
+	<g data-name="Cross">
+		<g data-name="Rari">
+			<g filter="url(#f1)">
+				<g>
+					<use xlink:href="#c1"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

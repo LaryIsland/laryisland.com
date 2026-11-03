@@ -1,0 +1,131 @@
+name = "ScreenFX"
+summary = "Customise overlays and screen effects, resource pack compatible"
+icon = "images/mods/screenfx.webp"
+tags = ["Fabric", "Client-side"]
+page_tags = ["Fabric", "Quilt", "Client-side"]
+source = "https://github.com/LaryIsland/ScreenFX"
+description = "ScreenFX: a client-side Fabric mod for customising Minecraft's overlays and screen effects, with before and after examples"
+
+# The first link is the orange button. page_only links are left off the home page card.
+links = [
+	{ label = "Modrinth", url = "https://modrinth.com/mod/screenfx" },
+	{ label = "CurseForge", url = "https://www.curseforge.com/minecraft/mc-mods/screenfx", page_only = true },
+]
+
+# version, license and released are required on every mod. The Details box shows Version first,
+# then the extra rows in details (in order), then License and Released.
+version = "1.5.1"
+license = "MIT"
+released = "February 2023"
+details = [
+	["Minecraft", "1.18 &ndash; 26.3"],
+	["Loaders", "Fabric, Quilt"],
+	["Environment", "Client-side"],
+]
+
+about = '''
+<p>ScreenFX gives you control over Minecraft's overlays and screen effects.</p>
+<p>It's fully client-side, and compatible with all resource packs.</p>
+<h3>Effects</h3>
+<ul class="featureList">
+	<li>Nether Portal</li>
+	<li>First Person Fire</li>
+	<li>Pumpkin Blur</li>
+	<li>Powder Snow Freezing</li>
+	<li>Spyglass Scope</li>
+	<li>Vignette/World Border</li>
+	<li>Distortion (Nausea)</li>
+	<li>Suffocation Overlay</li>
+	<li>Underwater Overlay</li>
+	<li>Elder Guardian Ghost</li>
+	<li>Totem of Undying</li>
+	<li>Held Items and Blocks</li>
+</ul>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+# Where scripts/fetch_stats.py gets the download count. `fallback` is used when there's no stats.json.
+[downloads]
+modrinth = "screenfx"
+curseforge = 821617
+fallback = 109708
+
+# Before/after sliders, using images/screenfx/<image>_vanilla.webp and <image>_modded.webp
+[comparisons]
+note = "Drag the slider: vanilla on the left, ScreenFX on the right."
+images = [
+	["fire", "Fire"],
+	["portal", "Portal"],
+	["pumpkin", "Pumpkin Blur"],
+	["freezing", "Freeze"],
+	["spyglass", "Spyglass"],
+	["distortion", "Distortion"],
+	["vignette", "Vignette"],
+	["stuckinwall", "Stuck in Wall"],
+	["elderguardian", "Elder Guardian"],
+]
+
+[[changelog]]
+version = "1.5.1"
+changes = [
+	"Tidier options screen: no background blur, a lighter background, and more compact options",
+	"Backported to 1.20.1",
+]
+
+[[changelog]]
+version = "1.5.0"
+changes = [
+	"Added an option for the suffocation overlay's opacity",
+	"Now built for several Minecraft versions at once, starting with 1.21.x",
+]
+
+[[changelog]]
+version = "1.4.2"
+changes = ["Added Simplified Chinese (thanks FyrGlow)"]
+
+[[changelog]]
+version = "1.4.1"
+changes = [
+	"Fixed the options screen not showing properly",
+	"Fixed a conflict with Sodium that drew the UI wrongly underwater",
+]
+
+[[changelog]]
+version = "1.4.0"
+changes = [
+	"Added testing modes",
+	"Added tooltips to the less obvious settings",
+	"Corrected the distortion effect",
+	"Standardised option values",
+]
+
+[[changelog]]
+version = "1.3.2"
+changes = ["Updated to 1.20.2"]
+
+[[changelog]]
+version = "1.3.1"
+changes = ["Added a toggle for the Nether portal fade-in, which restores vanilla behaviour"]
+
+[[changelog]]
+version = "1.3.0"
+changes = ["Individual items can now have their own held offsets"]
+
+[[changelog]]
+version = "1.2.0"
+changes = [
+	"Added options for held item position, scale and rotation",
+	"Items and blocks can be transformed separately",
+]
+
+[[changelog]]
+version = "1.1.0"
+changes = [
+	"Added spyglass overlay colour",
+	"Fixed the spyglass texture and overlay opacities affecting each other",
+]
+
+[[changelog]]
+version = "1.0.0"
+changes = ["Initial release"]

@@ -1,0 +1,27 @@
+body {
+	color: var(--color-text-bright);
+	text-align: center;
+}
+
+h1 {
+	font-size: 50vmin;
+	text-shadow: 1vmin 0.5vmin #000000;
+	margin: 0;
+}
+
+p {
+	font-size: 5vmin;
+	padding-bottom: 7vmin;
+	margin: 0;
+	text-shadow: 0.4vmin 0.2vmin #000000;
+}
+
+.button {
+	padding: 1vmin 2vmin;
+	font-size: 8vmin;
+	line-height: 10vmin;
+}
+
+.button:active {
+	padding: 0.9vmin 1.8vmin;
+}

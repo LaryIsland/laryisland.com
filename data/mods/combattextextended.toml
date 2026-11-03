@@ -1,0 +1,37 @@
+name = "Combat Text Extended"
+summary = "Enhance Blizzard's Scrolling Combat Text, with edit mode styling"
+tags = ["Combat", "UI"]
+
+links = [
+	{ label = "GitHub", url = "https://github.com/LaryIsland/CombatTextExtended" },
+]
+
+# Fills in Version and Released, and adds an "In development" tag. Remove it on release, and add version and released.
+in_development = true
+license = "GPL-3.0"
+
+about = '''
+<p>Combat Text Extended customises Blizzard's scrolling combat text, configured through Edit Mode.</p>
+<h3>Built on Blizzard's combat text</h3>
+<p>It extends Blizzard's own combat text, so every event is accurate, even in combat.</p>
+<h3>Set it up in Edit Mode</h3>
+<p>Drag areas to where you want them and edit their settings in the same panel as Blizzard's own frames.</p>
+<h3>Features</h3>
+<ul>
+	<li>Unlimited individually configurable areas</li>
+	<li>Route each event to any area, with its own settings</li>
+	<li>Cooldown ready alerts, optionally from the Cooldown Manager</li>
+	<li>Triggers for abilities becoming usable</li>
+	<li>Loot, currency, experience and skill ups</li>
+	<li>Mik's Scrolling Battle Text layouts</li>
+	<li>Test mode for easier setup</li>
+</ul>
+'''
+
+# Slash commands, shown in their own section after About
+commands = [
+	["/ctx", "Opens the addon options"],
+	["/ctx types", "Opens event types and triggers"],
+	["/ctx test", "Shows test combat text"],
+	["/ctx help", "Lists the commands"],
+]

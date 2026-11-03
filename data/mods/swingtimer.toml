@@ -1,0 +1,57 @@
+name = "LaryIsland's Swing Timer"
+summary = "Swing timers for self and target, with better Auto Shot timing"
+tags = ["Combat", "UI"]
+source = "https://github.com/LaryIsland/SwingTimer"
+
+links = [
+	{ label = "CurseForge", url = "https://www.curseforge.com/wow/addons/laryislands-swingtimer" },
+]
+
+version = "1.3.1"
+license = "GPL-3.0"
+released = "September 2026"
+
+commands = [
+	["/lst", "Opens the options"],
+]
+
+about = '''
+<p>Swing timer bars for your main hand, off-hand and ranged weapon, plus your target's swings.</p>
+<h3>Features</h3>
+<ul>
+	<li>Auto Shot/Wand timing: shows the last 0.5s of each shot, when you have to stand still to fire</li>
+	<li>Bars for your target's swings, in their own colour</li>
+	<li>Drag the bars anywhere, and set their size, spacing, font, texture, border and colours</li>
+	<li>Fonts, textures and borders from LibSharedMedia</li>
+	<li>Optional swing speed shown on each bar</li>
+	<li>Preview and simulate modes, to set it all up outside of combat</li>
+</ul>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+[downloads]
+curseforge = 1711947
+fallback = 127
+
+[[changelog]]
+version = "1.3.1"
+changes = [
+	"Added bar borders",
+	"More reliable off-hand detection",
+]
+
+[[changelog]]
+version = "1.3.0"
+changes = ["Added an option to recolour the bars while a next-hit ability is queued"]
+
+[[changelog]]
+version = "1.2.0"
+changes = [
+	"Added profiles",
+	"More reliable font rendering",
+]
+
+[[changelog]]
+version = "1.1.0"
+changes = ["Initial release"]

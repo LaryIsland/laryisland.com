@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-60 2 417 417" width="417" height="417">
+	<defs>
+		<path id="p1" d="M96.77 323.55L267.67 323.55L267.67 388L29.88 388L29.88 33.02L96.77 33.02Z"/>
+		<mask id="o1" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p1" fill="#000"/></mask>
+		<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="148.77" y1="388" x2="148.77" y2="33.02"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p2" d="M100.77 31.77L97.23 28.23L121.23 4.23L124.77 7.77Z"/>
+		<path id="p3" d="M29.77 28.23L26.23 31.77L2.23 7.77L5.77 4.23Z"/>
+		<path id="p4" d="M122.2 293.27L125.8 296.73L101.8 321.73L98.2 318.27Z"/>
+		<path id="p5" d="M271.73 321.81L268.27 318.2L292.27 295.2L295.73 298.8Z"/>
+		<path id="p6" d="M268.23 391.77L271.77 388.23L295.77 412.23L292.23 415.77Z"/>
+		<path id="p7" d="M25.23 388.23L28.77 391.77L4.77 415.77L1.23 412.23Z"/>
+	</defs>
+	<g data-name="LARYISLAND under">
+		<g data-name="L1 under">
+			<g data-name="L1 under outer">
+				<use xlink:href="#p1" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o1)"/>
+			</g>
+			<g data-name="L1 under fill">
+				<use xlink:href="#p1" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p1" fill="url(#g1)"/>
+			</g>
+			<g data-name="L1 under inner">
+				<use xlink:href="#p1" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o1)"/>
+			</g>
+			<g data-name="Shape 4">
+				<use xlink:href="#p2" fill="#000000"/>
+			</g>
+			<g data-name="Shape 5">
+				<use xlink:href="#p3" fill="#000000"/>
+			</g>
+			<g data-name="Shape 6">
+				<use xlink:href="#p4" fill="#000000"/>
+			</g>
+			<g data-name="Shape 7">
+				<use xlink:href="#p5" fill="#000000"/>
+			</g>
+			<g data-name="Shape 8">
+				<use xlink:href="#p6" fill="#000000"/>
+			</g>
+			<g data-name="Shape 9">
+				<use xlink:href="#p7" fill="#000000"/>
+			</g>
+		</g>
+	</g>
+</svg>

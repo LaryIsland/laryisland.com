@@ -1,0 +1,55 @@
+name = "Pitiful Loot"
+summary = "Raid loot rolls with a per-item pity timer"
+tags = ["Raid"]
+
+links = [
+	{ label = "GitHub", url = "https://github.com/LaryIsland/PitifulLoot" },
+]
+
+# Fills in Version and Released, and adds an "In development" tag. Remove it on release, and add version and released.
+in_development = true
+license = "GPL-3.0"
+
+about = '''
+<p>Pitiful Loot is a guild raid loot addon that adds a per-item pity timer to loot rolls. Every lost roll on an item makes your next roll
+	on that same item stronger, so players who've waited the longest are favoured without ever being guaranteed a win.</p>
+<p>Everything happens in-game. Raiders don't need the addon to take part, typing <code>/roll</code> is enough, though with it they see more of what's going on.
+	Officers keep the authoritative ledger, and every client keeps its own log to check against.</p>
+'''
+
+commands = [
+	["/pl", "Shows or hides the addon"],
+	["/pl options", "Opens the Options tab"],
+	["/pl roll &lt;item&gt;", "Starts a roll"],
+	["/pl pass", "Passes on the roll in progress"],
+	["/pl pity [name]", "Lists pity"],
+	["/pl help", "Lists every command"],
+]
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+[[tabs]]
+title = "Rules"
+body = '''
+<p class="modNote">These rules come from the current design draft, and may change before 1.0.</p>
+<dl class="infoList">
+	<dt>Pity gain</dt>
+	<dd>+10 for every lost need roll, on that item only.</dd>
+	<dt>Pity cap</dt>
+	<dd>+50.</dd>
+	<dt>Effective roll</dt>
+	<dd><code>min(d100 + pity + modifier, 100)</code></dd>
+	<dt>Off-spec</dt>
+	<dd>A &minus;20 modifier.</dd>
+	<dt>Ties</dt>
+	<dd>Reroll among the tied players only, and pity is kept.</dd>
+	<dt>Winning</dt>
+	<dd>You can't need-roll that item again, and its pity is cleared.</dd>
+	<dt>Greed rolls</dt>
+	<dd>Give no pity.</dd>
+	<dt>Passing</dt>
+	<dd>Passing, or not rolling, has no effect on pity.</dd>
+	<dt>Leaving</dt>
+	<dd>&minus;10 pity a week, starting 7 days after leaving the guild.</dd>
+</dl>
+'''

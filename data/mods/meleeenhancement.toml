@@ -1,0 +1,58 @@
+name = "Melee Enhancement"
+summary = "A few tweaks to Zer0 and Krieg to enhance their melee gameplay"
+tags = ["BL2"]
+source = "https://github.com/LaryIsland/bl-sdk-mods/tree/main/MeleeEnhancement"
+
+links = [
+	{ label = "Nexus", url = "https://www.nexusmods.com/borderlands2/mods/732" },
+]
+
+version = "2.0"
+license = "MIT"
+released = "July 2024"
+details = [
+	["Game", "BL2"],
+	["Co-op", "Supported"],
+]
+
+about = '''
+<p>Tweak some of Zer0's and Krieg's skills, to let melee gameplay flow more fluidly.</p>
+<div class="sideBySide">
+	<div>
+		<h3>Zer0</h3>
+		<dl class="optionList">
+			<dt>Fearless</dt>
+			<dd>Increases shield recharge delay</dd>
+			<dt>Kunai</dt>
+			<dd>No longer harms Zer0</dd>
+		</dl>
+	</div>
+	<div>
+		<h3>Krieg</h3>
+		<dl class="optionList">
+			<dt>Silence the Voices</dt>
+			<dd>Self-hit chance scales down with skill points</dd>
+			<dt>Buzz Axe Bombardier</dt>
+			<dd>Sets off an additional slag explosion</dd>
+		</dl>
+	</div>
+</div>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+[downloads]
+nexus = "borderlands2/732"
+fallback = 9
+
+[[changelog]]
+version = "2.0"
+changes = [
+	"Ported to the new Python SDK (v3.8). Older SDK versions should keep using v1.0",
+	"Uses the SDK's new built-in Structs, so the Structs mod is no longer required",
+	"Buzz Axe Bombardier regains its regular explosion, with an additional slag explosion that no longer slags Krieg",
+]
+
+[[changelog]]
+version = "1.0"
+changes = ["Initial release"]

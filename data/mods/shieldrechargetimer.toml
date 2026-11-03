@@ -1,0 +1,55 @@
+name = "Shield Recharge Timer"
+summary = "Displays a HUD timer counting the seconds before your shield starts to recharge"
+tags = ["BL2", "TPS"]
+source = "https://github.com/LaryIsland/bl-sdk-mods/tree/main/ShieldRechargeTimer"
+
+links = [
+	{ label = "Nexus", url = "https://www.nexusmods.com/borderlands2/mods/731" },
+]
+
+version = "2.0"
+license = "MIT"
+released = "July 2024"
+details = [
+	["Games", "BL2, TPS"],
+	["Co-op", "Client-side"],
+]
+
+about = '''
+<p>Adds a timer to your HUD that counts the seconds before your shield starts to recharge.</p>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+# Tabs, before Commands, Examples and Changelog. The title is the tab's name, so the body has no heading.
+[[tabs]]
+title = "Options"
+body = '''
+<ul>
+	<li>Text colour and font</li>
+	<li>Timer size and position</li>
+	<li>Show only when your shield is depleted</li>
+	<li>Show only with a Roid shield</li>
+</ul>
+'''
+
+[downloads]
+nexus = "borderlands2/731"
+fallback = 14
+
+[screenshot]
+src = "images/mods/shieldrechargetimer.webp"
+width = 421
+height = 238
+alt = "The timer above an empty shield bar, showing 5.3 seconds"
+
+[[changelog]]
+version = "2.0"
+changes = [
+	"Ported to the new Python SDK (v3.8). Older SDK versions should keep using v1.0",
+	"Now works client-side in co-op",
+]
+
+[[changelog]]
+version = "1.0"
+changes = ["Initial release (thanks RedxYeti and ZetaDaemon)"]

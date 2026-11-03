@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 -1 3261 835" width="3261" height="835">
+	<defs>
+		<path id="p1" d="M1569.95 399.1L1529.91 399.1L1529.91 391.05L1569.95 391.05ZM1577.72 411.56C1577.51 411.98 1577.02 412.4 1576.39 412.61C1570.09 433.96 1559.38 444.25 1538.24 450.2C1537.26 448.17 1534.67 445.02 1532.92 443.2C1550.49 439 1562.11 429.41 1565.47 417.09L1523.05 417.09L1523.05 408.83L1569.25 408.83L1570.23 408.13ZM1645.25 390.35C1645.18 391.05 1644.62 391.54 1643.22 391.75L1643.22 413.66C1643.22 428.5 1638.32 442.29 1618.65 450.41C1617.32 448.66 1614.03 445.37 1611.93 443.9C1630.48 436.83 1634.12 425.21 1634.12 413.59L1634.12 389.72ZM1603.74 427.8L1603.74 393.36L1614.73 393.92C1614.66 394.69 1614.03 395.18 1612.7 395.39L1612.7 427.8ZM1669.82 413.94L1728.27 413.94L1728.27 422.76L1672.76 422.76C1672.34 423.46 1671.36 423.95 1670.38 424.09ZM1799.96 395.39C1799.75 395.88 1799.26 396.23 1798.56 396.44C1795.41 404.21 1789.53 413.38 1783.79 419.05C1781.97 417.58 1778.26 415.41 1775.95 414.29C1780.36 410.65 1784.49 404.84 1786.31 400.5L1741.02 400.5L1741.02 392.17L1791.42 392.17L1792.4 391.54ZM1773.22 408.97C1773.15 409.67 1772.45 410.23 1771.33 410.44C1769.58 425.77 1763.77 441.59 1749.7 450.06C1747.81 448.52 1744.45 445.79 1742.07 444.46C1755.37 437.32 1760.83 423.46 1761.81 407.78Z"/>
+		<path id="p2" d="M2200.15 395.04C2199.73 395.6 2199.03 395.88 2197.91 395.81C2192.45 401.13 2185.66 406.8 2179.01 411.7C2179.78 411.91 2180.55 412.26 2181.25 412.47C2181.04 413.1 2180.41 413.66 2179.22 413.8L2179.22 450.34L2169.91 450.34L2169.91 417.44C2163.68 421.64 2154.37 426.82 2146.67 430.53C2145.55 428.57 2143.17 425.35 2141.35 423.74C2159.62 415.62 2180.62 401.06 2191.33 388.6ZM2264.25 399.1L2224.21 399.1L2224.21 391.05L2264.25 391.05ZM2272.02 411.56C2271.81 411.98 2271.32 412.4 2270.69 412.61C2264.39 433.96 2253.68 444.25 2232.54 450.2C2231.56 448.17 2228.97 445.02 2227.22 443.2C2244.79 439 2256.41 429.41 2259.77 417.09L2217.35 417.09L2217.35 408.83L2263.55 408.83L2264.53 408.13ZM2294.44 393.15C2301.44 395.32 2309.84 399.03 2314.95 402.39L2310.33 410.37C2305.29 407.01 2297.03 403.16 2290.31 400.78ZM2292.06 440.54C2315.65 433.26 2331.89 419.54 2340.01 400.29C2342.6 402.39 2345.61 404.07 2348.2 405.47C2339.52 424.58 2322.79 439.49 2299.62 447.68C2299.48 448.45 2299.06 449.22 2298.43 449.5ZM2411.72 386.57C2414.66 389.09 2418.51 392.94 2420.47 395.88L2416.41 399.24C2414.66 396.65 2410.67 392.17 2407.87 389.79ZM2407.73 428.01C2401.92 424.65 2392.75 420.31 2385.82 417.51L2385.82 450.06L2376.44 450.06L2376.44 388.53L2387.92 389.09C2387.85 389.93 2387.29 390.63 2385.82 390.84L2385.82 410.79L2387.57 408.41C2395.27 411.14 2405.77 415.76 2412.7 419.4ZM2402.13 392.8C2404.79 395.04 2408.64 399.17 2410.88 402.32L2406.82 405.75C2405 403.09 2401.01 398.47 2398.28 396.09Z"/>
+		<filter id="dim0" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.9"/><feFuncG type="linear" slope="0.9"/><feFuncB type="linear" slope="0.9"/></feComponentTransfer></filter>
+		<filter id="dim1" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.85"/><feFuncG type="linear" slope="0.85"/><feFuncB type="linear" slope="0.85"/></feComponentTransfer></filter>
+		<filter id="dim2" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.8"/><feFuncG type="linear" slope="0.8"/><feFuncB type="linear" slope="0.8"/></feComponentTransfer></filter>
+		<filter id="dim3" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.75"/><feFuncG type="linear" slope="0.75"/><feFuncB type="linear" slope="0.75"/></feComponentTransfer></filter>
+		<filter id="dim4" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.7"/><feFuncG type="linear" slope="0.7"/><feFuncB type="linear" slope="0.7"/></feComponentTransfer></filter>
+		<filter id="dim5" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.65"/><feFuncG type="linear" slope="0.65"/><feFuncB type="linear" slope="0.65"/></feComponentTransfer></filter>
+		<filter id="dim6" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.6"/><feFuncG type="linear" slope="0.6"/><feFuncB type="linear" slope="0.6"/></feComponentTransfer></filter>
+		<filter id="dim7" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.55"/><feFuncG type="linear" slope="0.55"/><feFuncB type="linear" slope="0.55"/></feComponentTransfer></filter>
+		<filter id="dim8" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.5"/><feFuncG type="linear" slope="0.5"/><feFuncB type="linear" slope="0.5"/></feComponentTransfer></filter>
+		<filter id="dim9" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.45"/><feFuncG type="linear" slope="0.45"/><feFuncB type="linear" slope="0.45"/></feComponentTransfer></filter>
+		<filter id="dim10" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.4"/><feFuncG type="linear" slope="0.4"/><feFuncB type="linear" slope="0.4"/></feComponentTransfer></filter>
+		<filter id="dim11" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="linear" slope="0.35"/><feFuncG type="linear" slope="0.35"/><feFuncB type="linear" slope="0.35"/></feComponentTransfer></filter>
+		<g id="art">
+		<g data-name="Cross">
+			<g data-name="Irando">
+				<use xlink:href="#p1" fill="#a07a28"/>
+			</g>
+			<g data-name="Rari">
+				<use xlink:href="#p2" fill="#a07a28"/>
+			</g>
+		</g>
+		</g>
+	</defs>
+	<view id="shade0" viewBox="-2 -1 3261 835"/>
+	<use xlink:href="#art" y="0" filter="url(#dim0)"/>
+	<view id="shade1" viewBox="-2 834 3261 835"/>
+	<use xlink:href="#art" y="835" filter="url(#dim1)"/>
+	<view id="shade2" viewBox="-2 1669 3261 835"/>
+	<use xlink:href="#art" y="1670" filter="url(#dim2)"/>
+	<view id="shade3" viewBox="-2 2504 3261 835"/>
+	<use xlink:href="#art" y="2505" filter="url(#dim3)"/>
+	<view id="shade4" viewBox="-2 3339 3261 835"/>
+	<use xlink:href="#art" y="3340" filter="url(#dim4)"/>
+	<view id="shade5" viewBox="-2 4174 3261 835"/>
+	<use xlink:href="#art" y="4175" filter="url(#dim5)"/>
+	<view id="shade6" viewBox="-2 5009 3261 835"/>
+	<use xlink:href="#art" y="5010" filter="url(#dim6)"/>
+	<view id="shade7" viewBox="-2 5844 3261 835"/>
+	<use xlink:href="#art" y="5845" filter="url(#dim7)"/>
+	<view id="shade8" viewBox="-2 6679 3261 835"/>
+	<use xlink:href="#art" y="6680" filter="url(#dim8)"/>
+	<view id="shade9" viewBox="-2 7514 3261 835"/>
+	<use xlink:href="#art" y="7515" filter="url(#dim9)"/>
+	<view id="shade10" viewBox="-2 8349 3261 835"/>
+	<use xlink:href="#art" y="8350" filter="url(#dim10)"/>
+	<view id="shade11" viewBox="-2 9184 3261 835"/>
+	<use xlink:href="#art" y="9185" filter="url(#dim11)"/>
+</svg>

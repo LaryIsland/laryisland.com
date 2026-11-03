@@ -1,0 +1,916 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-2 -1 3261 835" width="3261" height="835">
+	<defs>
+		<path id="p1" d="M3211.09 740.63C3200.19 759.67 3184.27 774.16 3163.36 784.09C3142.45 794.01 3117.18 798.98 3087.56 798.98L2970.12 798.98L2970.12 444L3087.31 444C3117.75 444 3143.46 449.29 3164.46 459.87C3185.46 470.45 3201.2 485.26 3211.7 504.3C3222.2 523.35 3227.45 545.64 3227.45 571.2L3227.45 671.78C3227.45 698.64 3221.99 721.59 3211.09 740.63ZM3158.11 569.24C3158.11 549.87 3152.09 534.9 3140.05 524.32C3128 513.74 3110.99 508.45 3089.02 508.45L3037.02 508.45L3037.02 734.53L3089.02 734.53C3110.99 734.53 3128 729.24 3140.05 718.66C3152.09 708.08 3158.11 693.1 3158.11 673.74Z"/>
+		<mask id="o1" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p1" fill="#000"/></mask>
+		<linearGradient id="g1" gradientUnits="userSpaceOnUse" x1="3098.79" y1="798.98" x2="3098.79" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p2" d="M2942.2 419.73L2945.8 416.27L2969.8 441.27L2966.2 444.73Z"/>
+		<path id="p3" d="M3039.23 514.77L3042.77 511.23L3066.77 535.23L3063.23 538.77Z"/>
+		<path id="p4" d="M3041.77 733.77L3038.23 730.23L3063.23 705.23L3066.77 708.77Z"/>
+		<path id="p5" d="M2945.8 827.73L2942.2 824.27L2966.2 799.27L2969.8 802.73Z"/>
+		<path id="p6" d="M2831.19 539.07L2704.96 798.98L2623.18 798.98L2623.18 444.24L2687.14 444.24L2687.14 700.14L2812.87 444.24L2895.15 444.24L2895.15 798.98L2831.19 798.98Z"/>
+		<mask id="o2" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p6" fill="#000"/></mask>
+		<linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="2759.16" y1="798.98" x2="2759.16" y2="444.24"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p7" d="M2595.23 420.77L2598.77 417.23L2622.77 441.23L2619.23 444.77Z"/>
+		<path id="p8" d="M2712.23 416.23L2715.77 419.77L2691.77 443.77L2688.23 440.23Z"/>
+		<path id="p9" d="M2694.43 680.57L2689.56 679.43L2712.56 580.43L2717.44 581.57Z"/>
+		<path id="p10" d="M2793.92 419.39L2798.08 416.61L2814.08 440.61L2809.92 443.39Z"/>
+		<path id="p11" d="M2920.2 416.27L2923.8 419.73L2899.8 444.73L2896.2 441.27Z"/>
+		<path id="p12" d="M2896.2 802.73L2899.8 799.27L2923.8 824.27L2920.2 827.73Z"/>
+		<path id="p13" d="M2828.23 799.23L2831.77 802.77L2806.77 827.77L2803.23 824.23Z"/>
+		<path id="p14" d="M2824.57 559.43L2829.43 560.57L2805.43 663.57L2800.57 662.43Z"/>
+		<path id="p15" d="M2703.89 802.35L2708.11 799.65L2724.11 824.65L2719.89 827.35Z"/>
+		<path id="p16" d="M2620.23 799.23L2623.77 802.77L2598.77 827.77L2595.23 824.23Z"/>
+		<path id="p17" d="M2371.61 798.98L2235.87 444L2307.89 444L2327.82 500.88L2457.88 500.88L2477.81 444L2549.83 444L2414.09 798.98ZM2350.41 565.34L2392.85 686.43L2435.29 565.34Z"/>
+		<mask id="o3" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p17" fill="#000"/></mask>
+		<linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="2392.85" y1="798.98" x2="2392.85" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p18" d="M2196.55 420.03L2199.45 415.97L2234.45 440.97L2231.55 445.03Z"/>
+		<path id="p19" d="M2324.93 416.59L2329.07 419.41L2312.07 444.41L2307.93 441.59Z"/>
+		<path id="p20" d="M2345.93 471.59L2350.07 474.41L2333.07 499.41L2328.93 496.59Z"/>
+		<path id="p21" d="M2435.94 474.42L2440.06 471.58L2458.06 497.58L2453.94 500.42Z"/>
+		<path id="p22" d="M2457.93 419.41L2462.07 416.59L2479.07 441.59L2474.93 444.41Z"/>
+		<path id="p23" d="M2587.57 415.95L2590.43 420.05L2554.43 445.05L2551.57 440.95Z"/>
+		<path id="p24" d="M2435.04 824.55L2430.96 827.45L2413.96 803.44L2418.04 800.55Z"/>
+		<path id="p25" d="M2368.97 799.54L2373.03 802.46L2355.03 827.46L2350.97 824.54Z"/>
+		<path id="p26" d="M1990.92 798.98L1924.03 798.98L1924.03 444L2161.82 444L2161.82 508.45L1990.92 508.45Z"/>
+		<mask id="o4" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p26" fill="#000"/></mask>
+		<linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="2042.92" y1="798.98" x2="2042.92" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p27" d="M1896.2 419.73L1899.8 416.27L1923.8 441.27L1920.2 444.73Z"/>
+		<path id="p28" d="M2187.23 416.23L2190.77 419.77L2165.77 444.77L2162.23 441.23Z"/>
+		<path id="p29" d="M2162.23 512.77L2165.77 509.23L2190.77 534.23L2187.23 537.77Z"/>
+		<path id="p30" d="M1993.23 514.77L1996.77 511.23L2020.77 535.23L2017.23 538.77Z"/>
+		<path id="p31" d="M1991.23 802.77L1994.77 799.23L2019.77 824.23L2016.23 827.77Z"/>
+		<path id="p32" d="M1921.23 799.23L1924.77 802.77L1899.77 827.77L1896.23 824.23Z"/>
+		<path id="p33" d="M1785.88 635.77C1770.83 642.04 1752.07 647.37 1729.61 651.76C1728.63 651.92 1727.69 652.13 1726.8 652.37C1725.91 652.62 1724.97 652.82 1723.99 652.98C1723.34 653.14 1722.69 653.27 1722.04 653.35C1721.39 653.43 1720.74 653.55 1720.09 653.72C1704.46 656.81 1692.34 659.74 1683.71 662.51C1675.08 665.27 1667.84 669.62 1661.98 675.57C1656.12 681.51 1653.19 689.61 1653.19 699.86L1653.19 700.1C1653.19 712.31 1658.81 721.79 1670.04 728.55C1681.27 735.3 1697.14 738.68 1717.65 738.68C1731.32 738.68 1745.6 736.07 1760.49 730.87C1775.39 725.65 1789.67 718.33 1803.34 708.89L1831.66 765.53C1820.27 773.35 1808.22 780.02 1795.53 785.55C1782.83 791.08 1769.85 795.32 1756.59 798.25C1743.32 801.18 1730.34 802.64 1717.65 802.64C1689.97 802.64 1666.38 798.37 1646.85 789.83C1627.31 781.28 1612.42 768.87 1602.17 752.59C1591.91 736.32 1586.79 716.7 1586.79 693.76L1586.79 693.51C1586.79 667.63 1592.24 647.65 1603.14 633.58C1614.05 619.5 1627.31 609.65 1642.94 604.03C1658.56 598.42 1678.26 593.74 1702.02 590L1707.39 589.26C1707.88 589.1 1708.33 589.02 1708.74 589.02C1709.14 589.02 1709.59 588.94 1710.08 588.78C1723.59 586.66 1734.65 584.3 1743.28 581.7C1751.91 579.09 1758.91 575.02 1764.28 569.49C1769.65 563.95 1772.33 556.46 1772.33 547.03L1772.33 546.78C1772.33 533.27 1766.31 522.82 1754.27 515.41C1742.22 508 1725.3 504.3 1703.49 504.3C1684.6 504.3 1666.21 507.35 1648.31 513.46C1630.4 519.56 1614.62 528.23 1600.95 539.46L1569.94 484.28C1581.17 475.01 1593.91 467.07 1608.15 460.48C1622.39 453.89 1637.61 448.88 1653.8 445.46C1670 442.05 1686.56 440.34 1703.49 440.34C1731.97 440.34 1756.34 444.57 1776.61 453.03C1796.87 461.49 1812.29 473.79 1822.87 489.9C1833.45 506.01 1838.74 525.38 1838.74 548L1838.74 548.49C1838.74 572.58 1833.69 591.58 1823.6 605.5C1813.51 619.41 1800.94 629.5 1785.88 635.77Z"/>
+		<mask id="o5" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p33" fill="#000"/></mask>
+		<linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="1704.34" y1="802.64" x2="1704.34" y2="440.34"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p34" d="M1866.61 772.57L1865.39 777.43L1833.39 769.43L1834.61 764.57Z"/>
+		<path id="p35" d="M1811.6 670.31L1816.4 671.69L1806.4 706.69L1801.6 705.31Z"/>
+		<path id="p36" d="M1598.54 540.57L1603.46 541.43L1596.46 581.43L1591.54 580.57Z"/>
+		<path id="p37" d="M1535.54 481.46L1536.46 476.54L1568.46 482.54L1567.54 487.46Z"/>
+		<path id="p38" d="M1413.54 444L1482.87 444L1482.87 798.98L1413.54 798.98Z"/>
+		<mask id="o6" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p38" fill="#000"/></mask>
+		<linearGradient id="g6" gradientUnits="userSpaceOnUse" x1="1448.2" y1="798.98" x2="1448.2" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p39" d="M1508.2 416.27L1511.8 419.73L1487.8 444.73L1484.2 441.27Z"/>
+		<path id="p40" d="M1385.23 419.77L1388.77 416.23L1413.77 441.23L1410.23 444.77Z"/>
+		<path id="p41" d="M1511.73 824.2L1508.27 827.8L1483.27 803.8L1486.73 800.2Z"/>
+		<path id="p42" d="M1388.77 827.77L1385.23 824.23L1410.23 799.23L1413.77 802.77Z"/>
+		<path id="p43" d="M1180.72 646.15L1112.85 798.98L1042.78 798.98L1147.28 580.96L1147.28 444L1214.17 444L1214.17 580.96L1318.66 798.98L1248.6 798.98Z"/>
+		<mask id="o7" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p43" fill="#000"/></mask>
+		<linearGradient id="g7" gradientUnits="userSpaceOnUse" x1="1180.72" y1="798.98" x2="1180.72" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p44" d="M1119.27 419.8L1122.73 416.2L1147.73 440.2L1144.27 443.8Z"/>
+		<clipPath id="i1"><use xlink:href="#p44"/></clipPath>
+		<path id="p45" d="M1239.23 416.23L1242.77 419.77L1218.77 443.77L1215.23 440.23Z"/>
+		<clipPath id="i2"><use xlink:href="#p45"/></clipPath>
+		<path id="p46" d="M1241.39 573.57L1242.61 578.43L1218.61 584.43L1217.39 579.57Z"/>
+		<clipPath id="i3"><use xlink:href="#p46"/></clipPath>
+		<path id="p47" d="M1119.42 578.43L1120.58 573.57L1145.58 579.57L1144.42 584.43Z"/>
+		<clipPath id="i4"><use xlink:href="#p47"/></clipPath>
+		<path id="p48" d="M1362.31 823.87L1359.69 828.13L1320.69 804.13L1323.31 799.87Z"/>
+		<clipPath id="i5"><use xlink:href="#p48"/></clipPath>
+		<path id="p49" d="M1245.93 799.59L1250.07 802.41L1233.07 827.41L1228.93 824.59Z"/>
+		<clipPath id="i6"><use xlink:href="#p49"/></clipPath>
+		<path id="p50" d="M1179 657L1183 657L1183 717L1179 717Z"/>
+		<clipPath id="i7"><use xlink:href="#p50"/></clipPath>
+		<path id="p51" d="M1133.08 824.61L1128.92 827.39L1112.92 803.39L1117.08 800.61Z"/>
+		<clipPath id="i8"><use xlink:href="#p51"/></clipPath>
+		<path id="p52" d="M1038.63 798.91L1041.37 803.09L1003.37 828.09L1000.63 823.91Z"/>
+		<clipPath id="i9"><use xlink:href="#p52"/></clipPath>
+		<path id="p53" d="M934.94 600.01C949.83 608.79 961.34 621.2 969.48 637.24C977.62 653.27 981.69 671.86 981.69 693.02C981.69 714.18 977.62 732.78 969.48 748.81C961.34 764.84 949.87 777.25 935.06 786.04C920.25 794.83 903.08 799.22 883.54 799.22L728.03 799.22L728.03 444L794.92 444L794.92 586.82L835.5 586.82L915.53 444L996.58 444L911.73 590.33C919.99 592.53 927.72 595.75 934.94 600.01ZM896.24 656.4C891.03 652.98 885.01 651.28 878.17 651.28L794.92 651.28L794.92 734.77L878.17 734.77C885.17 734.77 891.27 733.06 896.48 729.64C901.69 726.23 905.72 721.34 908.57 715C911.41 708.65 912.84 701.32 912.84 693.02C912.68 684.72 911.17 677.4 908.32 671.05C905.47 664.7 901.45 659.82 896.24 656.4Z"/>
+		<mask id="o8" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p53" fill="#000"/></mask>
+		<linearGradient id="g8" gradientUnits="userSpaceOnUse" x1="862.3" y1="799.22" x2="862.3" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p54" d="M897.84 419.26L902.16 416.74L916.16 440.74L911.84 443.26Z"/>
+		<clipPath id="i10"><use xlink:href="#p54"/></clipPath>
+		<path id="p55" d="M1040.76 416.83L1043.24 421.17L1001.24 445.17L998.76 440.83Z"/>
+		<clipPath id="i11"><use xlink:href="#p55"/></clipPath>
+		<path id="p56" d="M951.25 575.61L952.75 580.38L917.75 591.38L916.25 586.61Z"/>
+		<clipPath id="i12"><use xlink:href="#p56"/></clipPath>
+		<path id="p57" d="M800.77 732.77L797.23 729.23L820.23 706.23L823.77 709.77Z"/>
+		<clipPath id="i13"><use xlink:href="#p57"/></clipPath>
+		<path id="p58" d="M824.77 678.23L821.23 681.77L796.23 656.77L799.77 653.23Z"/>
+		<clipPath id="i14"><use xlink:href="#p58"/></clipPath>
+		<path id="p59" d="M703.8 827.73L700.2 824.27L724.2 799.27L727.8 802.73Z"/>
+		<clipPath id="i15"><use xlink:href="#p59"/></clipPath>
+		<path id="p60" d="M700.23 419.77L703.77 416.23L727.77 440.23L724.23 443.77Z"/>
+		<path id="p61" d="M819.19 416.27L822.8 419.73L799.8 443.73L796.19 440.27Z"/>
+		<path id="p62" d="M800.9 585.63L797.1 582.37L821.1 554.37L824.9 557.63Z"/>
+		<path id="p63" d="M819.7 556.98L824.3 555.02L836.3 583.02L831.7 584.98Z"/>
+		<path id="p64" d="M476.46 798.98L340.72 444L412.74 444L432.67 500.88L562.72 500.88L582.66 444L654.68 444L518.94 798.98ZM455.26 565.34L497.7 686.43L540.14 565.34Z"/>
+		<mask id="o9" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p64" fill="#000"/></mask>
+		<linearGradient id="g9" gradientUnits="userSpaceOnUse" x1="497.7" y1="798.98" x2="497.7" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p65" d="M539.08 824.61L534.92 827.39L518.92 803.39L523.08 800.61Z"/>
+		<path id="p66" d="M472.89 799.65L477.11 802.35L461.11 827.35L456.89 824.65Z"/>
+		<path id="p67" d="M691.55 415.97L694.45 420.03L659.45 445.03L656.55 440.97Z"/>
+		<path id="p68" d="M561.93 419.41L566.07 416.59L583.07 441.59L578.93 444.41Z"/>
+		<path id="p69" d="M563 496.5L559 499.5L541 475.5L545 472.5Z"/>
+		<path id="p70" d="M449.91 471.63L454.09 474.37L437.09 500.37L432.91 497.63Z"/>
+		<path id="p71" d="M428.93 416.59L433.07 419.41L416.07 444.41L411.93 441.59Z"/>
+		<path id="p72" d="M301.59 421.06L304.41 416.94L339.41 440.94L336.59 445.06Z"/>
+		<path id="p73" d="M96.77 798.98L29.88 798.98L29.88 444L267.67 444L267.67 508.45L96.77 508.45Z"/>
+		<mask id="o10" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p73" fill="#000"/></mask>
+		<linearGradient id="g10" gradientUnits="userSpaceOnUse" x1="148.77" y1="798.98" x2="148.77" y2="444"><stop offset="0" stop-color="#d6002c"/><stop offset="0.5" stop-color="#f37e49"/><stop offset="1" stop-color="#f7a657"/></linearGradient>
+		<path id="p74" d="M124.77 824.23L121.23 827.77L97.23 803.77L100.77 800.23Z"/>
+		<path id="p75" d="M5.77 827.77L2.23 824.23L26.23 800.23L29.77 803.77Z"/>
+		<path id="p76" d="M98.2 513.73L101.8 510.27L125.8 535.27L122.2 538.73Z"/>
+		<path id="p77" d="M295.73 533.2L292.27 536.8L268.27 513.8L271.73 510.19Z"/>
+		<path id="p78" d="M292.23 416.23L295.77 419.77L271.77 443.77L268.23 440.23Z"/>
+		<path id="p79" d="M1.23 419.77L4.77 416.23L28.77 440.23L25.23 443.77Z"/>
+		<path id="p80" d="M3211.7 328.7C3201.2 347.74 3185.46 362.55 3164.46 373.13C3143.46 383.71 3117.75 389 3087.31 389L2970.12 389L2970.12 34.02L3087.56 34.02C3117.18 34.02 3142.45 38.99 3163.36 48.91C3184.27 58.84 3200.19 73.33 3211.09 92.37C3221.99 111.41 3227.45 134.36 3227.45 161.22L3227.45 261.8C3227.45 287.36 3222.2 309.65 3211.7 328.7ZM3158.11 159.26C3158.11 139.9 3152.09 124.92 3140.05 114.34C3128 103.76 3110.99 98.47 3089.02 98.47L3037.02 98.47L3037.02 324.55L3089.02 324.55C3110.99 324.55 3128 319.26 3140.05 308.68C3152.09 298.1 3158.11 283.13 3158.11 263.76Z"/>
+		<mask id="o11" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p80" fill="#000"/></mask>
+		<path id="p81" d="M2966.2 388.27L2969.8 391.73L2945.8 416.73L2942.2 413.27Z"/>
+		<path id="p82" d="M3063.23 294.23L3066.77 297.77L3042.77 321.77L3039.23 318.23Z"/>
+		<path id="p83" d="M3066.77 124.23L3063.23 127.77L3038.23 102.77L3041.77 99.23Z"/>
+		<path id="p84" d="M2969.8 30.27L2966.2 33.73L2942.2 8.73L2945.8 5.27Z"/>
+		<path id="p85" d="M2687.14 132.86L2687.14 388.76L2623.18 388.76L2623.18 34.02L2704.96 34.02L2831.19 293.93L2831.19 34.02L2895.15 34.02L2895.15 388.76L2812.87 388.76Z"/>
+		<mask id="o12" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p85" fill="#000"/></mask>
+		<path id="p86" d="M2619.23 388.23L2622.77 391.77L2598.77 415.77L2595.23 412.23Z"/>
+		<path id="p87" d="M2688.23 392.77L2691.77 389.23L2715.77 413.23L2712.23 416.77Z"/>
+		<path id="p88" d="M2717.44 251.43L2712.56 252.57L2689.56 153.57L2694.44 152.43Z"/>
+		<path id="p89" d="M2809.92 389.61L2814.08 392.39L2798.08 416.39L2793.92 413.61Z"/>
+		<path id="p90" d="M2896.2 391.73L2899.8 388.27L2923.8 413.27L2920.2 416.73Z"/>
+		<path id="p91" d="M2920.2 5.27L2923.8 8.73L2899.8 33.73L2896.2 30.27Z"/>
+		<path id="p92" d="M2803.23 8.77L2806.77 5.23L2831.77 30.23L2828.23 33.77Z"/>
+		<path id="p93" d="M2800.57 170.57L2805.43 169.43L2829.43 272.43L2824.57 273.57Z"/>
+		<path id="p94" d="M2719.89 5.65L2724.11 8.35L2708.11 33.35L2703.89 30.65Z"/>
+		<path id="p95" d="M2595.23 8.77L2598.77 5.23L2623.77 30.23L2620.23 33.77Z"/>
+		<path id="p96" d="M2457.88 332.12L2327.82 332.12L2307.89 389L2235.87 389L2371.61 34.02L2414.09 34.02L2549.83 389L2477.81 389ZM2392.85 146.57L2350.41 267.66L2435.29 267.66Z"/>
+		<mask id="o13" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p96" fill="#000"/></mask>
+		<path id="p97" d="M2231.55 387.97L2234.45 392.03L2199.45 417.03L2196.55 412.97Z"/>
+		<path id="p98" d="M2307.93 391.41L2312.07 388.59L2329.07 413.59L2324.93 416.41Z"/>
+		<path id="p99" d="M2328.93 336.41L2333.07 333.59L2350.07 358.59L2345.93 361.41Z"/>
+		<path id="p100" d="M2453.94 332.58L2458.06 335.42L2440.06 361.42L2435.94 358.58Z"/>
+		<path id="p101" d="M2474.93 388.59L2479.07 391.41L2462.07 416.41L2457.93 413.59Z"/>
+		<path id="p102" d="M2551.57 392.05L2554.43 387.95L2590.43 412.95L2587.57 417.05Z"/>
+		<path id="p103" d="M2418.04 32.45L2413.96 29.55L2430.96 5.55L2435.04 8.45Z"/>
+		<path id="p104" d="M2350.97 8.46L2355.03 5.54L2373.03 30.54L2368.97 33.46Z"/>
+		<path id="p105" d="M1925.03 389L1925.03 34.02L1991.92 34.02L1991.92 324.55L2162.82 324.55L2162.82 389Z"/>
+		<mask id="o14" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p105" fill="#000"/></mask>
+		<path id="p106" d="M1921.2 388.27L1924.8 391.73L1900.8 416.73L1897.2 413.27Z"/>
+		<path id="p107" d="M2163.23 391.77L2166.77 388.23L2191.77 413.23L2188.23 416.77Z"/>
+		<path id="p108" d="M2188.23 295.23L2191.77 298.77L2166.77 323.77L2163.23 320.23Z"/>
+		<path id="p109" d="M2018.23 294.23L2021.77 297.77L1997.77 321.77L1994.23 318.23Z"/>
+		<path id="p110" d="M2017.23 5.23L2020.77 8.77L1995.77 33.77L1992.23 30.23Z"/>
+		<path id="p111" d="M1897.23 8.77L1900.77 5.23L1925.77 30.23L1922.23 33.77Z"/>
+		<path id="p112" d="M1776.61 379.97C1756.34 388.43 1731.97 392.66 1703.49 392.66C1686.56 392.66 1670 390.95 1653.8 387.54C1637.61 384.12 1622.39 379.11 1608.15 372.52C1593.91 365.93 1581.17 357.99 1569.94 348.72L1600.95 293.54C1614.62 304.77 1630.4 313.44 1648.31 319.54C1666.21 325.65 1684.6 328.7 1703.49 328.7C1725.3 328.7 1742.22 325 1754.27 317.59C1766.31 310.18 1772.33 299.73 1772.33 286.22L1772.33 285.97C1772.33 276.54 1769.65 269.05 1764.28 263.51C1758.91 257.98 1751.91 253.91 1743.28 251.3C1734.65 248.7 1723.59 246.34 1710.08 244.22C1709.59 244.06 1709.14 243.98 1708.74 243.98C1708.33 243.98 1707.88 243.9 1707.39 243.74L1702.02 243C1678.26 239.26 1658.56 234.58 1642.94 228.97C1627.31 223.35 1614.05 213.5 1603.14 199.42C1592.24 185.35 1586.79 165.37 1586.79 139.49L1586.79 139.24C1586.79 116.29 1591.91 96.68 1602.17 80.41C1612.42 64.13 1627.31 51.72 1646.85 43.17C1666.38 34.63 1689.97 30.36 1717.65 30.36C1730.34 30.36 1743.32 31.82 1756.59 34.75C1769.85 37.68 1782.83 41.92 1795.53 47.45C1808.22 52.98 1820.27 59.65 1831.66 67.47L1803.34 124.11C1789.67 114.67 1775.39 107.35 1760.49 102.13C1745.6 96.93 1731.32 94.32 1717.65 94.32C1697.14 94.32 1681.27 97.7 1670.04 104.45C1658.81 111.21 1653.19 120.69 1653.19 132.9L1653.19 133.14C1653.19 143.39 1656.12 151.49 1661.98 157.43C1667.84 163.38 1675.08 167.73 1683.71 170.49C1692.34 173.26 1704.46 176.19 1720.09 179.28C1720.74 179.45 1721.39 179.57 1722.04 179.65C1722.69 179.73 1723.34 179.86 1723.99 180.02C1724.97 180.18 1725.91 180.38 1726.8 180.63C1727.69 180.87 1728.63 181.08 1729.61 181.24C1752.07 185.63 1770.83 190.96 1785.88 197.23C1800.94 203.49 1813.51 213.58 1823.6 227.5C1833.69 241.42 1838.74 260.42 1838.74 284.51L1838.74 285C1838.74 307.62 1833.45 326.99 1822.87 343.1C1812.29 359.21 1796.87 371.51 1776.61 379.97Z"/>
+		<mask id="o15" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p112" fill="#000"/></mask>
+		<path id="p113" d="M1834.61 68.43L1833.39 63.57L1865.39 55.57L1866.61 60.43Z"/>
+		<path id="p114" d="M1801.6 127.69L1806.4 126.31L1816.4 161.31L1811.6 162.69Z"/>
+		<path id="p115" d="M1591.54 252.43L1596.46 251.57L1603.46 291.57L1598.54 292.43Z"/>
+		<path id="p116" d="M1567.54 345.54L1568.46 350.46L1536.46 356.46L1535.54 351.54Z"/>
+		<path id="p117" d="M1413.54 34.02L1482.87 34.02L1482.87 389L1413.54 389Z"/>
+		<mask id="o16" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p117" fill="#000"/></mask>
+		<path id="p118" d="M1484.2 391.73L1487.8 388.27L1511.8 413.27L1508.2 416.73Z"/>
+		<path id="p119" d="M1410.23 388.23L1413.77 391.77L1388.77 416.77L1385.23 413.23Z"/>
+		<path id="p120" d="M1486.73 32.8L1483.27 29.2L1508.27 5.2L1511.73 8.8Z"/>
+		<path id="p121" d="M1413.77 30.23L1410.23 33.77L1385.23 8.77L1388.77 5.23Z"/>
+		<path id="p122" d="M1214.17 389L1147.28 389L1147.28 252.04L1042.78 34.02L1112.85 34.02L1180.72 186.85L1248.6 34.02L1318.66 34.02L1214.17 252.04Z"/>
+		<mask id="o17" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p122" fill="#000"/></mask>
+		<path id="p123" d="M1144.27 389.2L1147.73 392.8L1122.73 416.8L1119.27 413.2Z"/>
+		<clipPath id="i16"><use xlink:href="#p123"/></clipPath>
+		<path id="p124" d="M1215.23 392.77L1218.77 389.23L1242.77 413.23L1239.23 416.77Z"/>
+		<clipPath id="i17"><use xlink:href="#p124"/></clipPath>
+		<path id="p125" d="M1217.39 253.43L1218.61 248.57L1242.61 254.57L1241.39 259.43Z"/>
+		<clipPath id="i18"><use xlink:href="#p125"/></clipPath>
+		<path id="p126" d="M1144.42 248.57L1145.58 253.43L1120.58 259.43L1119.42 254.57Z"/>
+		<clipPath id="i19"><use xlink:href="#p126"/></clipPath>
+		<path id="p127" d="M1323.31 33.13L1320.69 28.87L1359.69 4.87L1362.31 9.13Z"/>
+		<clipPath id="i20"><use xlink:href="#p127"/></clipPath>
+		<path id="p128" d="M1228.93 8.41L1233.07 5.59L1250.07 30.59L1245.93 33.41Z"/>
+		<clipPath id="i21"><use xlink:href="#p128"/></clipPath>
+		<path id="p129" d="M1179 116L1183 116L1183 176L1179 176Z"/>
+		<clipPath id="i22"><use xlink:href="#p129"/></clipPath>
+		<path id="p130" d="M1117.08 32.39L1112.92 29.61L1128.92 5.61L1133.08 8.39Z"/>
+		<clipPath id="i23"><use xlink:href="#p130"/></clipPath>
+		<path id="p131" d="M1000.63 9.09L1003.37 4.91L1041.37 29.91L1038.63 34.09Z"/>
+		<clipPath id="i24"><use xlink:href="#p131"/></clipPath>
+		<path id="p132" d="M915.53 389L835.5 246.18L794.92 246.18L794.92 389L728.03 389L728.03 33.78L883.54 33.78C903.08 33.78 920.25 38.17 935.06 46.96C949.87 55.75 961.34 68.16 969.48 84.19C977.62 100.22 981.69 118.82 981.69 139.98C981.69 161.14 977.62 179.73 969.48 195.76C961.34 211.8 949.83 224.21 934.94 232.99C927.72 237.25 919.99 240.47 911.73 242.67L996.58 389ZM912.84 139.98C912.84 131.68 911.41 124.35 908.57 118C905.72 111.66 901.69 106.77 896.48 103.36C891.27 99.94 885.17 98.23 878.17 98.23L794.92 98.23L794.92 181.72L878.17 181.72C885.01 181.72 891.03 180.02 896.24 176.6C901.45 173.18 905.47 168.3 908.32 161.95C911.17 155.6 912.68 148.28 912.84 139.98Z"/>
+		<mask id="o18" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p132" fill="#000"/></mask>
+		<path id="p133" d="M911.84 389.74L916.16 392.26L902.16 416.26L897.84 413.74Z"/>
+		<clipPath id="i25"><use xlink:href="#p133"/></clipPath>
+		<path id="p134" d="M998.76 392.17L1001.24 387.83L1043.24 411.83L1040.76 416.17Z"/>
+		<clipPath id="i26"><use xlink:href="#p134"/></clipPath>
+		<path id="p135" d="M916.25 246.38L917.75 241.62L952.75 252.61L951.25 257.38Z"/>
+		<clipPath id="i27"><use xlink:href="#p135"/></clipPath>
+		<path id="p136" d="M823.77 123.23L820.23 126.77L797.23 103.77L800.77 100.23Z"/>
+		<clipPath id="i28"><use xlink:href="#p136"/></clipPath>
+		<path id="p137" d="M799.77 179.77L796.23 176.23L821.23 151.23L824.77 154.77Z"/>
+		<clipPath id="i29"><use xlink:href="#p137"/></clipPath>
+		<path id="p138" d="M727.8 30.27L724.2 33.73L700.2 8.73L703.8 5.27Z"/>
+		<clipPath id="i30"><use xlink:href="#p138"/></clipPath>
+		<path id="p139" d="M724.23 389.23L727.77 392.77L703.77 416.77L700.23 413.23Z"/>
+		<path id="p140" d="M796.2 392.73L799.81 389.27L822.81 413.27L819.19 416.73Z"/>
+		<path id="p141" d="M824.9 275.37L821.1 278.63L797.1 250.63L800.9 247.37Z"/>
+		<path id="p142" d="M831.7 248.02L836.3 249.98L824.3 277.98L819.7 276.02Z"/>
+		<path id="p143" d="M562.72 332.12L432.67 332.12L412.74 389L340.72 389L476.46 34.02L518.94 34.02L654.68 389L582.66 389ZM497.7 146.57L455.26 267.66L540.14 267.66Z"/>
+		<mask id="o19" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p143" fill="#000"/></mask>
+		<path id="p144" d="M523.08 32.39L518.92 29.61L534.92 5.61L539.08 8.39Z"/>
+		<path id="p145" d="M456.89 8.35L461.11 5.65L477.11 30.65L472.89 33.35Z"/>
+		<path id="p146" d="M656.55 392.03L659.45 387.97L694.45 412.97L691.55 417.03Z"/>
+		<path id="p147" d="M578.93 388.59L583.07 391.41L566.07 416.41L561.93 413.59Z"/>
+		<path id="p148" d="M545 360.5L541 357.5L559 333.5L563 336.5Z"/>
+		<path id="p149" d="M432.91 335.37L437.09 332.63L454.09 358.63L449.91 361.37Z"/>
+		<path id="p150" d="M411.93 391.41L416.07 388.59L433.07 413.59L428.93 416.41Z"/>
+		<path id="p151" d="M336.59 387.94L339.41 392.06L304.41 416.06L301.59 411.94Z"/>
+		<path id="p152" d="M29.88 389L29.88 34.02L96.77 34.02L96.77 324.55L267.67 324.55L267.67 389Z"/>
+		<mask id="o20" maskUnits="userSpaceOnUse" x="-500" y="-500" width="4257" height="1832"><rect x="-500" y="-500" width="4257" height="1832" fill="#fff"/><use xlink:href="#p152" fill="#000"/></mask>
+		<path id="p153" d="M100.77 32.77L97.23 29.23L121.23 5.23L124.77 8.77Z"/>
+		<path id="p154" d="M29.77 29.23L26.23 32.77L2.23 8.77L5.77 5.23Z"/>
+		<path id="p155" d="M122.2 294.27L125.8 297.73L101.8 322.73L98.2 319.27Z"/>
+		<path id="p156" d="M271.73 322.8L268.27 319.2L292.27 296.2L295.73 299.8Z"/>
+		<path id="p157" d="M268.23 392.77L271.77 389.23L295.77 413.23L292.23 416.77Z"/>
+		<path id="p158" d="M25.23 389.23L28.77 392.77L4.77 416.77L1.23 413.23Z"/>
+		<path id="p159" d="M1461 469L1461 369L2461 369L2461 469Z"/>
+	</defs>
+	<g data-name="LARYISLAND under">
+		<g data-name="D under">
+			<g data-name="D under outer">
+				<use xlink:href="#p1" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o1)"/>
+			</g>
+			<g data-name="D under fill">
+				<use xlink:href="#p1" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p1" fill="url(#g1)"/>
+			</g>
+			<g data-name="D under inner">
+				<use xlink:href="#p1" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o1)"/>
+			</g>
+			<g data-name="Shape 70">
+				<use xlink:href="#p2" fill="#000000"/>
+			</g>
+			<g data-name="Shape 71">
+				<use xlink:href="#p3" fill="#000000"/>
+			</g>
+			<g data-name="Shape 72">
+				<use xlink:href="#p4" fill="#000000"/>
+			</g>
+			<g data-name="Shape 73">
+				<use xlink:href="#p5" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="N under">
+			<g data-name="N under outer">
+				<use xlink:href="#p6" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o2)"/>
+			</g>
+			<g data-name="N under fill">
+				<use xlink:href="#p6" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p6" fill="url(#g2)"/>
+			</g>
+			<g data-name="N under inner">
+				<use xlink:href="#p6" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o2)"/>
+			</g>
+			<g data-name="Shape 60">
+				<use xlink:href="#p7" fill="#000000"/>
+			</g>
+			<g data-name="Shape 61">
+				<use xlink:href="#p8" fill="#000000"/>
+			</g>
+			<g data-name="Shape 62">
+				<use xlink:href="#p9" fill="#000000"/>
+			</g>
+			<g data-name="Shape 63">
+				<use xlink:href="#p10" fill="#000000"/>
+			</g>
+			<g data-name="Shape 64">
+				<use xlink:href="#p11" fill="#000000"/>
+			</g>
+			<g data-name="Shape 65">
+				<use xlink:href="#p12" fill="#000000"/>
+			</g>
+			<g data-name="Shape 66">
+				<use xlink:href="#p13" fill="#000000"/>
+			</g>
+			<g data-name="Shape 67">
+				<use xlink:href="#p14" fill="#000000"/>
+			</g>
+			<g data-name="Shape 68">
+				<use xlink:href="#p15" fill="#000000"/>
+			</g>
+			<g data-name="Shape 69">
+				<use xlink:href="#p16" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="A2 under">
+			<g data-name="A2 under outer">
+				<use xlink:href="#p17" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o3)"/>
+			</g>
+			<g data-name="A2 under fill">
+				<use xlink:href="#p17" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p17" fill="url(#g3)"/>
+			</g>
+			<g data-name="A2 under inner">
+				<use xlink:href="#p17" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o3)"/>
+			</g>
+			<g data-name="Shape 52">
+				<use xlink:href="#p18" fill="#000000"/>
+			</g>
+			<g data-name="Shape 53">
+				<use xlink:href="#p19" fill="#000000"/>
+			</g>
+			<g data-name="Shape 54">
+				<use xlink:href="#p20" fill="#000000"/>
+			</g>
+			<g data-name="Shape 55">
+				<use xlink:href="#p21" fill="#000000"/>
+			</g>
+			<g data-name="Shape 56">
+				<use xlink:href="#p22" fill="#000000"/>
+			</g>
+			<g data-name="Shape 57">
+				<use xlink:href="#p23" fill="#000000"/>
+			</g>
+			<g data-name="Shape 58">
+				<use xlink:href="#p24" fill="#000000"/>
+			</g>
+			<g data-name="Shape 59">
+				<use xlink:href="#p25" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="L2 under">
+			<g data-name="L2 under outer">
+				<use xlink:href="#p26" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o4)"/>
+			</g>
+			<g data-name="L2 under fill">
+				<use xlink:href="#p26" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p26" fill="url(#g4)"/>
+			</g>
+			<g data-name="L2 under inner">
+				<use xlink:href="#p26" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o4)"/>
+			</g>
+			<g data-name="Shape 46">
+				<use xlink:href="#p27" fill="#000000"/>
+			</g>
+			<g data-name="Shape 47">
+				<use xlink:href="#p28" fill="#000000"/>
+			</g>
+			<g data-name="Shape 48">
+				<use xlink:href="#p29" fill="#000000"/>
+			</g>
+			<g data-name="Shape 49">
+				<use xlink:href="#p30" fill="#000000"/>
+			</g>
+			<g data-name="Shape 50">
+				<use xlink:href="#p31" fill="#000000"/>
+			</g>
+			<g data-name="Shape 51">
+				<use xlink:href="#p32" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="S under">
+			<g data-name="S under outer">
+				<use xlink:href="#p33" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o5)"/>
+			</g>
+			<g data-name="S under fill">
+				<use xlink:href="#p33" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p33" fill="url(#g5)"/>
+			</g>
+			<g data-name="S under inner">
+				<use xlink:href="#p33" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o5)"/>
+			</g>
+			<g data-name="Shape 42">
+				<use xlink:href="#p34" fill="#000000"/>
+			</g>
+			<g data-name="Shape 43">
+				<use xlink:href="#p35" fill="#000000"/>
+			</g>
+			<g data-name="Shape 44">
+				<use xlink:href="#p36" fill="#000000"/>
+			</g>
+			<g data-name="Shape 45">
+				<use xlink:href="#p37" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="I under">
+			<g data-name="I under outer">
+				<use xlink:href="#p38" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o6)"/>
+			</g>
+			<g data-name="I under fill">
+				<use xlink:href="#p38" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p38" fill="url(#g6)"/>
+			</g>
+			<g data-name="I under inner">
+				<use xlink:href="#p38" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o6)"/>
+			</g>
+			<g data-name="Shape 38">
+				<use xlink:href="#p39" fill="#000000"/>
+			</g>
+			<g data-name="Shape 39">
+				<use xlink:href="#p40" fill="#000000"/>
+			</g>
+			<g data-name="Shape 40">
+				<use xlink:href="#p41" fill="#000000"/>
+			</g>
+			<g data-name="Shape 41">
+				<use xlink:href="#p42" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="Y under">
+			<g data-name="Y under outer">
+				<use xlink:href="#p43" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o7)"/>
+			</g>
+			<g data-name="Y under fill">
+				<use xlink:href="#p43" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p43" fill="url(#g7)"/>
+			</g>
+			<g data-name="Y under inner">
+				<use xlink:href="#p43" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o7)"/>
+			</g>
+			<g data-name="Shape 29">
+				<use xlink:href="#p44" fill="#000000"/>
+				<use xlink:href="#p44" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i1)"/>
+			</g>
+			<g data-name="Shape 30">
+				<use xlink:href="#p45" fill="#000000"/>
+				<use xlink:href="#p45" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i2)"/>
+			</g>
+			<g data-name="Shape 31">
+				<use xlink:href="#p46" fill="#000000"/>
+				<use xlink:href="#p46" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i3)"/>
+			</g>
+			<g data-name="Shape 32">
+				<use xlink:href="#p47" fill="#000000"/>
+				<use xlink:href="#p47" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i4)"/>
+			</g>
+			<g data-name="Shape 33">
+				<use xlink:href="#p48" fill="#000000"/>
+				<use xlink:href="#p48" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i5)"/>
+			</g>
+			<g data-name="Shape 34">
+				<use xlink:href="#p49" fill="#000000"/>
+				<use xlink:href="#p49" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i6)"/>
+			</g>
+			<g data-name="Shape 35">
+				<use xlink:href="#p50" fill="#000000"/>
+				<use xlink:href="#p50" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i7)"/>
+			</g>
+			<g data-name="Shape 36">
+				<use xlink:href="#p51" fill="#000000"/>
+				<use xlink:href="#p51" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i8)"/>
+			</g>
+			<g data-name="Shape 37">
+				<use xlink:href="#p52" fill="#000000"/>
+				<use xlink:href="#p52" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i9)"/>
+			</g>
+		</g>
+		<g data-name="R under">
+			<g data-name="R under outer">
+				<use xlink:href="#p53" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o8)"/>
+			</g>
+			<g data-name="R under fill">
+				<use xlink:href="#p53" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p53" fill="url(#g8)"/>
+			</g>
+			<g data-name="R under inner">
+				<use xlink:href="#p53" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o8)"/>
+			</g>
+			<g data-name="Shape 23">
+				<use xlink:href="#p54" fill="#000000"/>
+				<use xlink:href="#p54" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i10)"/>
+			</g>
+			<g data-name="Shape 24">
+				<use xlink:href="#p55" fill="#000000"/>
+				<use xlink:href="#p55" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i11)"/>
+			</g>
+			<g data-name="Shape 25">
+				<use xlink:href="#p56" fill="#000000"/>
+				<use xlink:href="#p56" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i12)"/>
+			</g>
+			<g data-name="Shape 26">
+				<use xlink:href="#p57" fill="#000000"/>
+				<use xlink:href="#p57" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i13)"/>
+			</g>
+			<g data-name="Shape 27">
+				<use xlink:href="#p58" fill="#000000"/>
+				<use xlink:href="#p58" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i14)"/>
+			</g>
+			<g data-name="Shape 28">
+				<use xlink:href="#p59" fill="#000000"/>
+				<use xlink:href="#p59" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i15)"/>
+			</g>
+			<g data-name="Shape 19">
+				<use xlink:href="#p60" fill="#000000"/>
+			</g>
+			<g data-name="Shape 20">
+				<use xlink:href="#p61" fill="#000000"/>
+			</g>
+			<g data-name="Shape 21">
+				<use xlink:href="#p62" fill="#000000"/>
+			</g>
+			<g data-name="Shape 22">
+				<use xlink:href="#p63" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="A1 under">
+			<g data-name="A1 under outer">
+				<use xlink:href="#p64" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o9)"/>
+			</g>
+			<g data-name="A1 under fill">
+				<use xlink:href="#p64" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p64" fill="url(#g9)"/>
+			</g>
+			<g data-name="A1 under inner">
+				<use xlink:href="#p64" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o9)"/>
+			</g>
+			<g data-name="Shape 11">
+				<use xlink:href="#p65" fill="#000000"/>
+			</g>
+			<g data-name="Shape 12">
+				<use xlink:href="#p66" fill="#000000"/>
+			</g>
+			<g data-name="Shape 13">
+				<use xlink:href="#p67" fill="#000000"/>
+			</g>
+			<g data-name="Shape 14">
+				<use xlink:href="#p68" fill="#000000"/>
+			</g>
+			<g data-name="Shape 15">
+				<use xlink:href="#p69" fill="#000000"/>
+			</g>
+			<g data-name="Shape 16">
+				<use xlink:href="#p70" fill="#000000"/>
+			</g>
+			<g data-name="Shape 17">
+				<use xlink:href="#p71" fill="#000000"/>
+			</g>
+			<g data-name="Shape 18">
+				<use xlink:href="#p72" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="L1 under">
+			<g data-name="L1 under outer">
+				<use xlink:href="#p73" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o10)"/>
+			</g>
+			<g data-name="L1 under fill">
+				<use xlink:href="#p73" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p73" fill="url(#g10)"/>
+			</g>
+			<g data-name="L1 under inner">
+				<use xlink:href="#p73" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o10)"/>
+			</g>
+			<g data-name="Shape 4">
+				<use xlink:href="#p74" fill="#000000"/>
+			</g>
+			<g data-name="Shape 5">
+				<use xlink:href="#p75" fill="#000000"/>
+			</g>
+			<g data-name="Shape 6">
+				<use xlink:href="#p76" fill="#000000"/>
+			</g>
+			<g data-name="Shape 7">
+				<use xlink:href="#p77" fill="#000000"/>
+			</g>
+			<g data-name="Shape 8">
+				<use xlink:href="#p78" fill="#000000"/>
+			</g>
+			<g data-name="Shape 9">
+				<use xlink:href="#p79" fill="#000000"/>
+			</g>
+		</g>
+	</g>
+	<g data-name="LARYISLAND">
+		<g data-name="D">
+			<g data-name="D outer">
+				<use xlink:href="#p80" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o11)"/>
+			</g>
+			<g data-name="D fill">
+				<use xlink:href="#p80" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p80" fill="#ffffff"/>
+			</g>
+			<g data-name="D inner">
+				<use xlink:href="#p80" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o11)"/>
+			</g>
+			<g data-name="Shape 70">
+				<use xlink:href="#p81" fill="#000000"/>
+			</g>
+			<g data-name="Shape 71">
+				<use xlink:href="#p82" fill="#000000"/>
+			</g>
+			<g data-name="Shape 72">
+				<use xlink:href="#p83" fill="#000000"/>
+			</g>
+			<g data-name="Shape 73">
+				<use xlink:href="#p84" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="N">
+			<g data-name="N outer">
+				<use xlink:href="#p85" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o12)"/>
+			</g>
+			<g data-name="N fill">
+				<use xlink:href="#p85" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p85" fill="#ffffff"/>
+			</g>
+			<g data-name="N inner">
+				<use xlink:href="#p85" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o12)"/>
+			</g>
+			<g data-name="Shape 60">
+				<use xlink:href="#p86" fill="#000000"/>
+			</g>
+			<g data-name="Shape 61">
+				<use xlink:href="#p87" fill="#000000"/>
+			</g>
+			<g data-name="Shape 62">
+				<use xlink:href="#p88" fill="#000000"/>
+			</g>
+			<g data-name="Shape 63">
+				<use xlink:href="#p89" fill="#000000"/>
+			</g>
+			<g data-name="Shape 64">
+				<use xlink:href="#p90" fill="#000000"/>
+			</g>
+			<g data-name="Shape 65">
+				<use xlink:href="#p91" fill="#000000"/>
+			</g>
+			<g data-name="Shape 66">
+				<use xlink:href="#p92" fill="#000000"/>
+			</g>
+			<g data-name="Shape 67">
+				<use xlink:href="#p93" fill="#000000"/>
+			</g>
+			<g data-name="Shape 68">
+				<use xlink:href="#p94" fill="#000000"/>
+			</g>
+			<g data-name="Shape 69">
+				<use xlink:href="#p95" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="A2">
+			<g data-name="A2 outer">
+				<use xlink:href="#p96" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o13)"/>
+			</g>
+			<g data-name="A2 fill">
+				<use xlink:href="#p96" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p96" fill="#ffffff"/>
+			</g>
+			<g data-name="A2 inner">
+				<use xlink:href="#p96" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o13)"/>
+			</g>
+			<g data-name="Shape 52">
+				<use xlink:href="#p97" fill="#000000"/>
+			</g>
+			<g data-name="Shape 53">
+				<use xlink:href="#p98" fill="#000000"/>
+			</g>
+			<g data-name="Shape 54">
+				<use xlink:href="#p99" fill="#000000"/>
+			</g>
+			<g data-name="Shape 55">
+				<use xlink:href="#p100" fill="#000000"/>
+			</g>
+			<g data-name="Shape 56">
+				<use xlink:href="#p101" fill="#000000"/>
+			</g>
+			<g data-name="Shape 57">
+				<use xlink:href="#p102" fill="#000000"/>
+			</g>
+			<g data-name="Shape 58">
+				<use xlink:href="#p103" fill="#000000"/>
+			</g>
+			<g data-name="Shape 59">
+				<use xlink:href="#p104" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="L2">
+			<g data-name="L2 outer">
+				<use xlink:href="#p105" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o14)"/>
+			</g>
+			<g data-name="L2 fill">
+				<use xlink:href="#p105" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p105" fill="#ffffff"/>
+			</g>
+			<g data-name="L2 inner">
+				<use xlink:href="#p105" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o14)"/>
+			</g>
+			<g data-name="Shape 46">
+				<use xlink:href="#p106" fill="#000000"/>
+			</g>
+			<g data-name="Shape 47">
+				<use xlink:href="#p107" fill="#000000"/>
+			</g>
+			<g data-name="Shape 48">
+				<use xlink:href="#p108" fill="#000000"/>
+			</g>
+			<g data-name="Shape 49">
+				<use xlink:href="#p109" fill="#000000"/>
+			</g>
+			<g data-name="Shape 50">
+				<use xlink:href="#p110" fill="#000000"/>
+			</g>
+			<g data-name="Shape 51">
+				<use xlink:href="#p111" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="S">
+			<g data-name="S outer">
+				<use xlink:href="#p112" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o15)"/>
+			</g>
+			<g data-name="S fill">
+				<use xlink:href="#p112" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p112" fill="#ffffff"/>
+			</g>
+			<g data-name="S inner">
+				<use xlink:href="#p112" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o15)"/>
+			</g>
+			<g data-name="Shape 42">
+				<use xlink:href="#p113" fill="#000000"/>
+			</g>
+			<g data-name="Shape 43">
+				<use xlink:href="#p114" fill="#000000"/>
+			</g>
+			<g data-name="Shape 44">
+				<use xlink:href="#p115" fill="#000000"/>
+			</g>
+			<g data-name="Shape 45">
+				<use xlink:href="#p116" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="I">
+			<g data-name="I outer">
+				<use xlink:href="#p117" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o16)"/>
+			</g>
+			<g data-name="I fill">
+				<use xlink:href="#p117" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p117" fill="#ffffff"/>
+			</g>
+			<g data-name="I inner">
+				<use xlink:href="#p117" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o16)"/>
+			</g>
+			<g data-name="Shape 38">
+				<use xlink:href="#p118" fill="#000000"/>
+			</g>
+			<g data-name="Shape 39">
+				<use xlink:href="#p119" fill="#000000"/>
+			</g>
+			<g data-name="Shape 40">
+				<use xlink:href="#p120" fill="#000000"/>
+			</g>
+			<g data-name="Shape 41">
+				<use xlink:href="#p121" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="Y">
+			<g data-name="Y outer">
+				<use xlink:href="#p122" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o17)"/>
+			</g>
+			<g data-name="Y fill">
+				<use xlink:href="#p122" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p122" fill="#ffffff"/>
+			</g>
+			<g data-name="Y inner">
+				<use xlink:href="#p122" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o17)"/>
+			</g>
+			<g data-name="Shape 29">
+				<use xlink:href="#p123" fill="#000000"/>
+				<use xlink:href="#p123" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i16)"/>
+			</g>
+			<g data-name="Shape 30">
+				<use xlink:href="#p124" fill="#000000"/>
+				<use xlink:href="#p124" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i17)"/>
+			</g>
+			<g data-name="Shape 31">
+				<use xlink:href="#p125" fill="#000000"/>
+				<use xlink:href="#p125" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i18)"/>
+			</g>
+			<g data-name="Shape 32">
+				<use xlink:href="#p126" fill="#000000"/>
+				<use xlink:href="#p126" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i19)"/>
+			</g>
+			<g data-name="Shape 33">
+				<use xlink:href="#p127" fill="#000000"/>
+				<use xlink:href="#p127" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i20)"/>
+			</g>
+			<g data-name="Shape 34">
+				<use xlink:href="#p128" fill="#000000"/>
+				<use xlink:href="#p128" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i21)"/>
+			</g>
+			<g data-name="Shape 35">
+				<use xlink:href="#p129" fill="#000000"/>
+				<use xlink:href="#p129" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i22)"/>
+			</g>
+			<g data-name="Shape 36">
+				<use xlink:href="#p130" fill="#000000"/>
+				<use xlink:href="#p130" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i23)"/>
+			</g>
+			<g data-name="Shape 37">
+				<use xlink:href="#p131" fill="#000000"/>
+				<use xlink:href="#p131" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i24)"/>
+			</g>
+		</g>
+		<g data-name="R">
+			<g data-name="R outer">
+				<use xlink:href="#p132" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o18)"/>
+			</g>
+			<g data-name="R fill">
+				<use xlink:href="#p132" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p132" fill="#ffffff"/>
+			</g>
+			<g data-name="R inner">
+				<use xlink:href="#p132" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o18)"/>
+			</g>
+			<g data-name="Shape 23">
+				<use xlink:href="#p133" fill="#000000"/>
+				<use xlink:href="#p133" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i25)"/>
+			</g>
+			<g data-name="Shape 24">
+				<use xlink:href="#p134" fill="#000000"/>
+				<use xlink:href="#p134" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i26)"/>
+			</g>
+			<g data-name="Shape 25">
+				<use xlink:href="#p135" fill="#000000"/>
+				<use xlink:href="#p135" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i27)"/>
+			</g>
+			<g data-name="Shape 26">
+				<use xlink:href="#p136" fill="#000000"/>
+				<use xlink:href="#p136" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i28)"/>
+			</g>
+			<g data-name="Shape 27">
+				<use xlink:href="#p137" fill="#000000"/>
+				<use xlink:href="#p137" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i29)"/>
+			</g>
+			<g data-name="Shape 28">
+				<use xlink:href="#p138" fill="#000000"/>
+				<use xlink:href="#p138" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" clip-path="url(#i30)"/>
+			</g>
+			<g data-name="Shape 19">
+				<use xlink:href="#p139" fill="#000000"/>
+			</g>
+			<g data-name="Shape 20">
+				<use xlink:href="#p140" fill="#000000"/>
+			</g>
+			<g data-name="Shape 21">
+				<use xlink:href="#p141" fill="#000000"/>
+			</g>
+			<g data-name="Shape 22">
+				<use xlink:href="#p142" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="A1">
+			<g data-name="A1 outer">
+				<use xlink:href="#p143" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o19)"/>
+			</g>
+			<g data-name="A1 fill">
+				<use xlink:href="#p143" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p143" fill="#ffffff"/>
+			</g>
+			<g data-name="A1 inner">
+				<use xlink:href="#p143" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o19)"/>
+			</g>
+			<g data-name="Shape 11">
+				<use xlink:href="#p144" fill="#000000"/>
+			</g>
+			<g data-name="Shape 12">
+				<use xlink:href="#p145" fill="#000000"/>
+			</g>
+			<g data-name="Shape 13">
+				<use xlink:href="#p146" fill="#000000"/>
+			</g>
+			<g data-name="Shape 14">
+				<use xlink:href="#p147" fill="#000000"/>
+			</g>
+			<g data-name="Shape 15">
+				<use xlink:href="#p148" fill="#000000"/>
+			</g>
+			<g data-name="Shape 16">
+				<use xlink:href="#p149" fill="#000000"/>
+			</g>
+			<g data-name="Shape 17">
+				<use xlink:href="#p150" fill="#000000"/>
+			</g>
+			<g data-name="Shape 18">
+				<use xlink:href="#p151" fill="#000000"/>
+			</g>
+		</g>
+		<g data-name="L1">
+			<g data-name="L1 outer">
+				<use xlink:href="#p152" fill="none" stroke="#000000" stroke-width="60" stroke-miterlimit="100" mask="url(#o20)"/>
+			</g>
+			<g data-name="L1 fill">
+				<use xlink:href="#p152" fill="none" stroke="#b20c4d" stroke-width="50" stroke-miterlimit="100"/>
+				<use xlink:href="#p152" fill="#ffffff"/>
+			</g>
+			<g data-name="L1 inner">
+				<use xlink:href="#p152" fill="none" stroke="#000000" stroke-width="10" stroke-miterlimit="100" mask="url(#o20)"/>
+			</g>
+			<g data-name="Shape 4">
+				<use xlink:href="#p153" fill="#000000"/>
+			</g>
+			<g data-name="Shape 5">
+				<use xlink:href="#p154" fill="#000000"/>
+			</g>
+			<g data-name="Shape 6">
+				<use xlink:href="#p155" fill="#000000"/>
+			</g>
+			<g data-name="Shape 7">
+				<use xlink:href="#p156" fill="#000000"/>
+			</g>
+			<g data-name="Shape 8">
+				<use xlink:href="#p157" fill="#000000"/>
+			</g>
+			<g data-name="Shape 9">
+				<use xlink:href="#p158" fill="#000000"/>
+			</g>
+		</g>
+	</g>
+	<g data-name="Cross">
+		<g data-name="Black Bar">
+			<use xlink:href="#p159" fill="#000000"/>
+		</g>
+	</g>
+</svg>

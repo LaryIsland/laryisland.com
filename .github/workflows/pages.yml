@@ -1,0 +1,47 @@
+# Builds and deploys the site to GitHub Pages, on every push and once a week to refresh the download counts,
+# changelogs and versions.
+# Repo Settings > Pages > Source must be set to "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  schedule:
+    - cron: "23 5 * * 1" # Mondays, 05:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # If this fails the site still builds, using each mod's fallback download count and its own changelog.
+      # The token only raises GitHub's rate limit for reading release notes.
+      - name: Fetch download counts and changelogs
+        run: python3 scripts/fetch_stats.py
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Build site
+        run: python3 build.py
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

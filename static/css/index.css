@@ -1,0 +1,113 @@
+/*
+
+	Intro
+
+*/
+.intro {
+	max-width: 38rem;
+	margin: 3rem auto 1rem;
+	text-align: center;
+	font-size: 1.2rem;
+	line-height: 1.6;
+	color: var(--color-text-muted);
+}
+
+
+/*
+
+	Mod cards
+
+*/
+.modGrid {
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+	gap: 1rem;
+}
+
+/* Frosted glass: mostly see-through, with what's behind blurred and brightened a little, which
+   both keeps the card about --color-surface's shade and lifts the faint icon so it shows through.
+   Every card is the same height, so each row lines up with the others; it's a minimum rather
+   than a fixed height so that on narrow screens, where text wraps more, it grows instead of
+   cutting text off. Fits a two-line description. */
+.modCard {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	min-height: 13rem;
+	box-sizing: border-box;
+	padding: 1.25rem;
+	background-color: var(--color-surface-glass);
+	-webkit-backdrop-filter: blur(7px) brightness(1.4);
+	backdrop-filter: blur(7px) brightness(1.4);
+	border: 1px solid var(--color-border);
+	border-radius: var(--radius-card);
+	transition: border-color 0.2s ease;
+}
+
+/* The game's icon, faint behind everything: centred just left of the first card's left edge, a
+   little below its top, so it spans the heading and the top of the card without reaching the
+   section above. When the window is too narrow for it to fit in the margin, it slides right just
+   enough to stay whole (the margin is half of what main's max-width leaves, plus main's padding).
+   z-index -1 puts it under the cards and text. */
+.sectionMark {
+	--mark-size: 14rem;
+	--margin: calc((100vw - min(100vw, var(--content-width))) / 2 + 1.25rem);
+	position: absolute;
+	left: max(-1.5rem, calc(var(--mark-size) / 2 - var(--margin)));
+	top: 3.75rem;
+	z-index: -1;
+	width: var(--mark-size);
+	height: var(--mark-size);
+	transform: translate(-50%, -50%);
+	color: var(--color-imprint);
+	pointer-events: none;
+}
+
+.modCard:hover {
+	border-color: var(--color-border-strong);
+}
+
+.modCard h3 {
+	margin: 0;
+	font-size: 1.3rem;
+	color: var(--color-text-bright);
+}
+
+/* The title link stretches over the whole card, so clicking anywhere opens the mod's page */
+.cardLink {
+	text-decoration: none;
+}
+
+.cardLink::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+}
+
+.cardLink:focus-visible {
+	outline: none;
+}
+
+.modCard:has(.cardLink:focus-visible) {
+	outline: 2px solid var(--color-accent-light);
+	outline-offset: 2px;
+}
+
+/* Buttons sit above the stretched link so they still go to their own pages. The row they're in spans the card, so
+   clicks pass through it, to the card, everywhere but the buttons themselves */
+.modCard .modLinks {
+	position: relative;
+	z-index: 1;
+	pointer-events: none;
+}
+
+.modCard .modLinks a {
+	pointer-events: auto;
+}
+
+.modCard p {
+	margin: 0.6rem 0 1.25rem;
+	line-height: 1.5;
+}
