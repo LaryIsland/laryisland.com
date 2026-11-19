@@ -1,0 +1,59 @@
+name = "TooManyTalents"
+summary = "Blizzard's talent window, with templates, targets, and a more compact layout"
+icon = "images/mods/toomanytalents-icon.webp"
+tags = ["UI"]
+source = "https://github.com/LaryIsland/TooManyTalents"
+
+links = [
+	{ label = "CurseForge", url = "https://www.curseforge.com/wow/addons/too-many-talents" },
+]
+
+version = "1.0.0"
+license = "GPL-3.0"
+released = "November 2026"
+
+commands = [
+	["/tmt", "Opens the talent window"],
+	["/tmt options", "Opens the talent window with its options"],
+]
+
+about = '''
+<h3>Templates</h3>
+<ul>
+	<li>Plan builds for <strong>any class</strong>, from the <strong>Templates</strong> tab</li>
+	<li><strong>Actions &gt; Apply</strong> learns a template in one go</li>
+	<li>Set a template as your <strong>target</strong>, and your own talents show where you differ</li>
+</ul>
+<h3>Sharing</h3>
+<ul>
+	<li><strong>Export</strong> a template as a line of text, or <strong>Import</strong> one someone has sent you</li>
+	<li><strong>Inspect Talents</strong> on another player opens their build, copy into a template with one click</li>
+</ul>
+<h3>Layout options</h3>
+<ul>
+	<li><strong>Space between trees</strong> and <strong>Space between talents</strong> sliders for a more compact window</li>
+	<li><strong>Icons</strong>, <strong>Points</strong> and <strong>Arrows</strong>: the classic square icons, rank badges and thick arrows</li>
+	<li>Shift-right-click on the window centres it on the screen</li>
+</ul>
+<h3>Credits</h3>
+<p>Inspired by Jerry's <strong>Talented</strong>, and Lethay who kept it going through Classic.</p>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+# The images are the README's, from the repo's Images folder
+[gallery]
+folder = "images/toomanytalents"
+images = [
+	{ file = "fire-mage-template.webp", alt = "A Fire Mage template in TooManyTalents, with the compact layout and Talented's square icons and rank badges" },
+	{ file = "rogue-target.webp", alt = "A Subtlety Rogue with a target template set, its ranks shown in blue on talents that differ" },
+	{ file = "fire-mage-default-look.webp", alt = "The same Fire Mage template with the game's own icons and the default spacing" },
+]
+
+[downloads]
+curseforge = 1814733
+fallback = 0
+
+[[changelog]]
+version = "1.0.0"
+changes = ["Initial release"]

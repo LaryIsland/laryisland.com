@@ -1,5 +1,6 @@
 name = "Pitiful Loot"
 summary = "Raid loot rolls with a per-item pity timer"
+icon = "images/mods/pitifulloot-icon.webp"
 tags = ["Raid"]
 
 links = [

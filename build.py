@@ -339,10 +339,9 @@ def mod_warnings(mod):
     summary = mod["summary"]
     if summary.endswith(".") or ". " in summary:
         found.append("summary should be one sentence with no full stop, since it's also the card text and page description")
+    # About needn't open with an introduction (the summary is the one-liner), but one mustn't just repeat it
     lead = lead_text(mod["about"])
-    if lead is None:
-        found.append("about should open with a <p> introducing the mod")
-    elif lead.rstrip(".").lower() == summary.lower():
+    if lead is not None and lead.rstrip(".").lower() == summary.lower():
         found.append("about's opening paragraph repeats the summary word for word")
     if not mod.get("in_development") and not any(key in mod for key in ("screenshot", "comparisons", "gallery")):
         found.append("has no screenshot, comparisons or gallery")
@@ -514,8 +513,11 @@ def build():
         mod = mods[slug]
         about = mod["about"].strip("\n")
         if "screenshot" in mod:
+            # Below the About text unless `top = true`; `border = false` drops its card border
             shot = mod["screenshot"]
-            about += f'\n<img class="screenshot" src="{shot["src"]}" width="{shot["width"]}" height="{shot["height"]}" alt="{attr(shot["alt"])}" />'
+            classes = "screenshot" if shot.get("border", True) else "screenshot borderless"
+            img = f'<img class="{classes}" src="{shot["src"]}" width="{shot["width"]}" height="{shot["height"]}" alt="{attr(shot["alt"])}" />'
+            about = f"{img}\n{about}" if shot.get("top") else f"{about}\n{img}"
         icon = f'<img class="modIcon" src="{mod["icon"]}" width="256" height="256" alt="" />' if "icon" in mod else ""
         main = render(
             load_template("mod.html"),

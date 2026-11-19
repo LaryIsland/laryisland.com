@@ -285,6 +285,11 @@ code {
 	border: 1px solid var(--color-border);
 }
 
+.screenshot.borderless {
+	border: none;
+	border-radius: 0;
+}
+
 
 /*
 
@@ -457,11 +462,15 @@ code {
 	flex: 0 0 100%;
 	aspect-ratio: 16 / 9;
 	overflow: hidden;
-	background-color: #000;
-	border: 1px solid var(--color-border);
 	border-radius: var(--radius-card);
 	scroll-snap-align: center;
 	transition: opacity 0.3s ease;
+}
+
+/* Images show the page through their transparent parts, with no border; only a video gets a black backdrop and the card border */
+.gallerySlide:has(iframe) {
+	background-color: #000;
+	border: 1px solid var(--color-border);
 }
 
 .gallerySlide img,

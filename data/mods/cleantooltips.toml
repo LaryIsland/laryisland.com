@@ -1,0 +1,63 @@
+name = "Clean Tooltips"
+summary = "Shorter, cleaner tooltips"
+icon = "images/mods/cleantooltips-icon.webp"
+tags = ["UI"]
+source = "https://github.com/LaryIsland/CleanTooltips"
+
+links = [
+	{ label = "CurseForge", url = "https://www.curseforge.com/wow/addons/clean-tooltips" },
+]
+
+version = "1.0.0"
+license = "GPL-3.0"
+released = "November 2026"
+
+commands = [
+	["/ctt", "Opens the options"],
+	["/ctt sources", "Shows or hides line sources beside tooltips"],
+	["/ctt last", "Lists the current tooltip's lines"],
+	["/ctt help", "Lists the commands"],
+]
+
+about = '''
+<h3>Clean-up</h3>
+<ul>
+	<li>Hide the sell price</li>
+	<li>Hide durability on undamaged items</li>
+	<li>Hide met requirements</li>
+	<li>Hide Soulbound, and Unique</li>
+	<li>Hide the faction and PvP on units</li>
+	<li>Shorten <strong>Use:</strong> and <strong>Equip:</strong> lines</li>
+	<li>And more!</li>
+</ul>
+<h3>Look</h3>
+<ul>
+	<li>Class colours for player names</li>
+	<li>Border colours: class, reaction, or item quality</li>
+	<li>Health bar texture, font and background colour</li>
+</ul>
+<h3>Sources</h3>
+<ul>
+	<li>See which addon added each tooltip line</li>
+	<li>Hide another addons lines either individually or entirely</li>
+</ul>
+<p>It's always better to turn a line off in the addon that adds it. This is for the ones you can't.</p>
+'''
+
+# Tables go last: in TOML, every key after a [table] header belongs to that table.
+
+[screenshot]
+src = "images/mods/cleantooltips.webp"
+width = 602
+height = 274
+alt = "The game's tooltip for Death Speaker Scepter beside the same tooltip with Clean Tooltips: shorter Equip lines, and no durability, level requirement or sell price"
+top = true
+border = false
+
+[downloads]
+curseforge = 1814714
+fallback = 0
+
+[[changelog]]
+version = "1.0.0"
+changes = ["Initial release"]
