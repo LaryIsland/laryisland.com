@@ -8,7 +8,7 @@ links = [
 	{ label = "CurseForge", url = "https://www.curseforge.com/wow/addons/too-many-talents" },
 ]
 
-version = "1.0.0"
+version = "1.1.3"
 license = "GPL-3.0"
 released = "November 2026"
 
@@ -53,6 +53,25 @@ images = [
 [downloads]
 curseforge = 1814733
 fallback = 0
+
+[[changelog]]
+version = "1.1.3"
+changes = [
+	"Fixed a hook causing taint whenever Blizzard's talent window opened",
+	"Fixed inspecting players below level 10 waiting several seconds before opening",
+]
+
+[[changelog]]
+version = "1.1.2"
+changes = ["Fixed the first inspect of a session showing the wrong UI"]
+
+[[changelog]]
+version = "1.1.1"
+changes = ["Fixed inspecting other players' talents causing interface taint"]
+
+[[changelog]]
+version = "1.1.0"
+changes = ["Added support for Dual Talent Specialisation"]
 
 [[changelog]]
 version = "1.0.0"

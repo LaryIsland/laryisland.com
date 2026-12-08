@@ -8,7 +8,7 @@ links = [
 	{ label = "CurseForge", url = "https://www.curseforge.com/wow/addons/clean-tooltips" },
 ]
 
-version = "1.0.0"
+version = "1.1.0"
 license = "GPL-3.0"
 released = "November 2026"
 
@@ -57,6 +57,10 @@ border = false
 [downloads]
 curseforge = 1814714
 fallback = 0
+
+[[changelog]]
+version = "1.1.0"
+changes = ["Shortened more lines (patterns, poisons, elixirs and damage procs), keeping the debuff type and naming the damage school"]
 
 [[changelog]]
 version = "1.0.0"

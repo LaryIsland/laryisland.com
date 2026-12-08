@@ -98,13 +98,28 @@ def readme_changelog(source):
     return entries
 
 
+def release_changes(body, version):
+    """The change lines from one release's notes. Notes come in two styles: CurseForge's packager writes "- " bullets
+    under a "## [1.3.1](…)" heading, and hand-written notes have plain lines under "## v1.1.3", followed by the
+    previous versions' sections too. Only the section headed with this release's own version is used, when there is
+    one. Lines made only of links ("[Full changelog](…)") are skipped."""
+    lines = body.splitlines()
+    own_heading = re.compile(r"#+\s.*(?<![\w.])v?" + re.escape(version) + r"(?![\w.]*\d)")
+    start = next((i + 1 for i, line in enumerate(lines) if own_heading.match(line.strip())), None)
+    if start is not None:
+        end = next((i for i in range(start, len(lines)) if lines[i].lstrip().startswith("#")), len(lines))
+        lines = lines[start:end]
+    only_links = re.compile(r"(\s*\[[^\]]*\]\([^)]*\))+\s*")
+    return [clean(line) for line in lines if line.strip() and not line.lstrip().startswith("#") and not only_links.fullmatch(line)]
+
+
 def github_changelog(source):
     owner_repo = re.match(r"https://github\.com/([^/]+/[^/]+)", source)[1]
     entries = []
     for release in get_json(f"https://api.github.com/repos/{owner_repo}/releases?per_page=100"):
         if not release["draft"] and not release["prerelease"]:
-            lines = (release["body"] or "").splitlines()
-            entries.append({"version": release["tag_name"].lstrip("v"), "changes": [clean(line) for line in lines if re.match(r"\s*[-*]\s", line)]})
+            version = release["tag_name"].lstrip("v")
+            entries.append({"version": version, "changes": release_changes(release["body"] or "", version)})
     # The first release's notes list every commit before it, from "Initial commit" on
     if entries:
         entries[-1]["changes"] = ["Initial release"]
